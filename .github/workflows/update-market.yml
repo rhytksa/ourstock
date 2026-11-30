@@ -4,8 +4,13 @@ on:
     - cron: '0 22 * * 0-4'
     - cron: '30 9 * * 1-5'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['index.html', 'bootstrap.js', '*.js', '*.css', 'favicon.svg', 'brief.json', '.github/workflows/update-market.yml']
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: market-radar-update
   cancel-in-progress: false
@@ -16,11 +21,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
         with:
           python-version: '3.12'
-      - run: pip install 'yfinance>=0.2.65,<2'
-      - run: python scripts/update_market.py
+      - if: github.event_name != 'push'
+        run: pip install 'yfinance>=0.2.65,<2'
+      - if: github.event_name != 'push'
+        run: python scripts/update_market.py
       - name: Commit updated briefing
+        if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -29,3 +38,20 @@ jobs:
             git commit -m "Update market briefing"
             git push
           fi
+      - name: Prepare Pages files
+        run: |
+          mkdir -p _site
+          cp index.html bootstrap.js dashboard-DdBvYyhx.js framework-D_rUT4EX.js rolldown-runtime-C60lm6uB.js index.t3dMrtWj.css favicon.svg brief.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
