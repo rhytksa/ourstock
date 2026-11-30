@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - if: github.event_name != 'push'
-        run: pip install 'yfinance>=0.2.65,<2'
+        run: pip install 'yfinance>=0.2.65,<2' exchange-calendars lxml requests
       - if: github.event_name != 'push'
         run: python scripts/update_market.py
       - name: Commit updated briefing
