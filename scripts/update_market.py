@@ -9,6 +9,9 @@ import exchange_calendars as xcals
 import pandas as pd
 import requests
 from io import StringIO
+from update_news import collect_news
+import logging
+logging.basicConfig(level=logging.INFO)
 
 ROOT=Path(__file__).resolve().parents[1]
 FILE=ROOT/"brief.json"
@@ -79,8 +82,19 @@ def collect(key,name,ticker,zone,cutoff):
             "url":"https://finance.yahoo.com/quote/"+quote(ticker,safe="")+"/history/"}
 def main():
     data=json.loads(FILE.read_text(encoding="utf-8"))
-    metrics=[collect(*s) for s in specs]
     old=sorted(data["briefs"],key=lambda b:b["asOf"],reverse=True)
+    metrics=[]; stale=[]
+    for spec in specs:
+        try:
+            metrics.append(collect(*spec))
+        except Exception as exc:
+            logging.warning("Market source unavailable %s: %s",spec[0],type(exc).__name__)
+            candidates=[p for b in old for p in b.get("metrics",[]) if p["key"]==spec[0]]
+            if candidates:
+                metrics.append(max(candidates,key=lambda p:p["date"]).copy())
+                stale.append(spec[1])
+    if not metrics:
+        raise RuntimeError("No market data available")
     for m in metrics:
         previous_dates=[p["date"] for b in old for p in b.get("metrics",[]) if p["key"]==m["key"]]
         if previous_dates and m["date"]<max(previous_dates):
@@ -88,11 +102,19 @@ def main():
                 last=next(p for b in old for p in b["metrics"] if p["key"]=="usdkrw" and p["date"]==max(previous_dates))
                 m.clear();m.update(last)
             else:
-                raise RuntimeError("Refusing to replace newer observation: "+m["key"])
-    parts=[f"{name} {m['value']:,.2f} ({m['date']}, {m['source']})" for m,(_,name,*_) in zip(metrics,specs)]
+                last=next(p for b in old for p in b["metrics"] if p["key"]==m["key"] and p["date"]==max(previous_dates))
+                m.clear();m.update(last)
+                stale.append(next(spec[1] for spec in specs if spec[0]==m["key"]))
+    names={spec[0]:spec[1] for spec in specs}
+    parts=[f"{names[m['key']]} {m['value']:,.2f} ({m['date']})" for m in metrics]
+    news,ok,failed=collect_news(now)
+    status=("지표 갱신 지연: "+", ".join(dict.fromkeys(stale))+". 기존 관측값 유지. ") if stale else ""
+    status+="뉴스·공시 "+str(len(news))+"건 수집. "
+    if failed:status+="일부 출처 접속 실패: "+", ".join(failed)+". "
+    summary=(status+"; ".join(parts)+". 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.")[:440]
     brief={"asOf":today,"title":"한·미 주요 시장 지표 자동 집계",
-           "summary":"; ".join(parts)+". 환율 기준은 출처에 따라 다릅니다. 뉴스와 인과관계는 별도 확인이 필요합니다.",
-           "metrics":metrics,"news":[],
+           "summary":summary,
+           "metrics":metrics,"news":news,
            "watch":[{"title":"한국은행 경제통계","detail":"금리·환율 공식 자료 확인","url":"https://ecos.bok.or.kr/"},
                     {"title":"금융위원회 보도자료","detail":"시장 관련 정책 원문 확인","url":"https://www.fsc.go.kr/no010101"},
                     {"title":"한국거래소 정보데이터시스템","detail":"국내 증시 거래일 및 수급 확인","url":"https://data.krx.co.kr/"}],
@@ -100,10 +122,16 @@ def main():
     # Preserve manually authored briefings instead of replacing their news.
     same=next((b for b in old if b["asOf"]==today),None)
     if same and same.get("news"):
-        brief["title"]=same["title"]
-        brief["summary"]=same["summary"]+" 최신 수집 지표: "+"; ".join(parts)+"."
-        brief["news"]=same["news"]
-        brief["watch"]=same["watch"]
+        manual=[x for x in same["news"] if not x.get("impact","").startswith(("자동 분류:","자동 수집:"))]
+        retained=manual+[x for x in same["news"] if x not in manual and not any(n["region"]==x["region"] for n in news)]
+        seen=set();merged=[]
+        for item in retained+news:
+            if item["url"] in seen:continue
+            seen.add(item["url"]);merged.append(item)
+        brief["news"]=merged[:24]
+        if manual and not same["title"].startswith("한·미 주요 시장 지표 자동 집계"):
+            brief["title"]=same["title"]
+            brief["watch"]=same["watch"]
     data["briefs"]=[brief]+[b for b in old if b["asOf"]!=today]
     data["available"]=True
     temp=FILE.with_suffix(".tmp")
