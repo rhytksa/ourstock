@@ -19,7 +19,7 @@ def google(query):
 FEEDS=[
  ("한국","국내 증시",google("(코스피 OR 코스닥) (마감 OR 외국인 OR 반도체 OR 환율)"),"news"),
  ("미국","미국 증시",google("(뉴욕증시 OR S&P500 OR 나스닥) (마감 OR 연준 OR 엔비디아)"),"news"),
- ("정책","한국은행","https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=200690","official"),
+ ("정책","한국은행","https://www.bok.or.kr/portal/bbs/B0000552/news.rss?menuNo=200690","official"),
  ("정책","금융위원회","https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111","official"),
  ("정책","미국 연방준비제도","https://www.federalreserve.gov/feeds/press_monetary.xml","official"),
  ("공시","금감원 DART","https://dart.fss.or.kr/api/todayRSS.xml","dart"),
