@@ -1,1 +1,1206 @@
-{"briefs":[{"asOf":"2026-11-27","title":"외국인 매수에 코스피 4.34% 상승, 코스닥 8.13% 급등","summary":"11월 27일 코스피는 4,915.68로 마감했습니다. 외국인이 유가증권시장에서 약 1.13조 원 순매수했고 반도체 대형주가 동반 상승했습니다. 증시안정펀드 가동 기대가 보도됐으며, 금융위가 공식 확인한 것은 기존 조치의 이행 점검입니다. 미국 26일 추수감사절 휴장으로 S&P 500과 VIX는 각각 25일 정규장 종가를 표시합니다.","metrics":[{"key":"kospi","date":"2026-11-27","value":4915.68,"previous":4711.21,"source":"연합뉴스","url":"https://www.yna.co.kr/amp/view/AKR20261127120451008"},{"key":"usdkrw","date":"2026-11-27","value":1337.9,"previous":1342.7,"source":"연합뉴스 · 서울 외환시장","url":"https://www.yna.co.kr/amp/view/AKR20261127127600002"},{"key":"sp500","date":"2026-11-25","value":7182.78,"previous":7201.09,"source":"AP","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09"},{"key":"vix","date":"2026-11-25","value":28.29,"previous":26.36,"source":"Cboe","url":"https://www.cboe.com/data/quotes/vix/metrics/"}],"news":[{"region":"한국","date":"2026-11-27","source":"연합뉴스","title":"외국인 1조 1,299억 원 순매수, 코스피 4,900선 회복","impact":"삼성전자와 SK하이닉스가 각각 4.55%, 5.41% 올랐고 코스닥은 8.13% 상승했습니다. 외국인과 기관의 동반 매수가 지수 상승을 뒷받침했습니다.","url":"https://www.yna.co.kr/amp/view/AKR20261127120451008"},{"region":"정책","date":"2026-11-27","source":"금융위원회","title":"관계기관, 증시안정조치 이행 점검","impact":"금융위는 기존 조치의 이행과 공매도 동향을 점검했다고 밝혔습니다. 이날 증안펀드 가동은 시장 기대 요인으로 보도됐으며, 실제 집행 여부는 별도 발표를 봐야 합니다.","url":"https://www.fsc.go.kr/no010101/88256"},{"region":"한국","date":"2026-11-27","source":"연합뉴스","title":"원·달러 1,337.90원, 전일 대비 4.80원 하락","impact":"연합뉴스는 증시 반등과 월말 수출업체의 달러 매도를 원화 강세에 힘을 보탠 요인으로 해석했습니다.","url":"https://www.yna.co.kr/amp/view/AKR20261127127600002"},{"region":"미국","date":"2026-11-27","source":"AP","title":"미국 증시 재개 앞두고 아시아 주요 증시 상승","impact":"AP는 AI 관련주 매수가 주요 지수를 지지하는 가운데 미국의 추가 관세 계획이 변수로 남았다고 보도했습니다.","url":"https://apnews.com/article/c7ef10c1dbc5fa09668bd4fe0729c613"}],"watch":[{"title":"미국 11월 27일 조기 마감","detail":"뉴욕증권거래소는 현지 오후 1시(한국시간 28일 오전 3시)에 마감합니다. 반도체주와 VIX의 정규장 종가를 확인할 시점입니다.","url":"https://www.nyse.com/trade/hours-calendars"},{"title":"증안펀드 관련 후속 발표","detail":"금융당국의 점검 이후 실제 가동 여부, 집행 규모와 시점이 공식 발표되는지 확인할 만합니다.","url":"https://www.fsc.go.kr/no010101/88256"},{"title":"외국인 매수 지속 여부","detail":"이번 반등을 이끈 외국인 순매수가 이어지는지, 반도체 외 업종도 강세를 유지하는지 살펴볼 만합니다.","url":"https://www.yna.co.kr/amp/view/AKR20261127120451008"}],"updatedAt":"2026-11-27T09:29:23.051Z"},{"asOf":"2026-11-26","title":"한은 기준금리 3.25%로 인상, 코스피 소폭 반등","summary":"11월 26일 코스피는 장중 2.56%까지 올랐으나 0.29% 상승으로 마쳤습니다. 한국은행은 기준금리를 0.25%p 인상했습니다. 미국 11월 25일 장에서는 S&P 500이 0.25% 내리고 VIX는 28.29로 올라 변동성이 높은 수준을 이어갔습니다.","metrics":[{"key":"kospi","date":"2026-11-26","value":4711.21,"previous":4697.51,"source":"연합뉴스","url":"https://www.yna.co.kr/amp/view/AKR20261126145451008"},{"key":"usdkrw","date":"2026-11-26","value":1342.7,"previous":1343.2,"source":"연합뉴스 · 서울 외환시장","url":"https://www.yna.co.kr/view/AKR20261126095751002"},{"key":"sp500","date":"2026-11-25","value":7182.78,"previous":7201.09,"source":"AP","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09"},{"key":"vix","date":"2026-11-25","value":28.29,"previous":26.36,"source":"Yahoo Finance · Cboe","url":"https://finance.yahoo.com/quote/%5EVIX/history/"}],"news":[{"region":"한국","date":"2026-11-26","source":"연합뉴스","title":"코스피 반등 폭 장 막판 축소","impact":"정규장 거래대금은 약 12.3조원으로 지난해 12월 24일 이후 최저였습니다. 반등이 이어지는지는 거래대금과 외국인 수급을 함께 확인할 만합니다.","url":"https://www.yna.co.kr/amp/view/AKR20261126145451008"},{"region":"미국","date":"2026-11-25","source":"AP","title":"S&P 500, 장중 3.2% 하락 후 낙폭 축소","impact":"AI 관련주가 이틀째 약세를 보였고 나스닥도 0.6% 내렸습니다. 다우는 0.3% 올라 주요 지수의 방향이 엇갈렸습니다.","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09"},{"region":"정책","date":"2026-11-26","source":"한국은행","title":"금통위, 기준금리 3.00%에서 3.25%로 인상","impact":"한국은행은 물가가 당분간 목표를 웃돌 것으로 봤습니다. 추가 인상 가능성은 국내 채권금리와 금리에 민감한 주식의 변수입니다.","url":"https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y"},{"region":"정책","date":"2026-11-26","source":"한국은행","title":"한은, 2027년 한국 성장률 4.1% 전망","impact":"한국은행은 반도체 수출 호조를 성장 전망의 근거로 들면서 글로벌 AI 투자와 지정학적 리스크를 불확실성으로 꼽았습니다.","url":"https://www.bok.or.kr/portal/bbs/B0000502/view.do?depth=201265&menuNo=201265&nttId=11067101&programType=newsData&relate=Y"}],"watch":[{"title":"국내 국고채 금리와 원·달러 환율","detail":"금리 인상 이후 단기 국고채 금리와 원·달러 환율이 어느 방향으로 움직이는지 확인하세요.","url":"https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y"},{"title":"코스피 반등의 지속 여부","detail":"외국인 순매도가 완화되는지, 거래대금이 회복되는지 확인하세요.","url":"https://www.yna.co.kr/amp/view/AKR20261126145451008"},{"title":"미국 추수감사절 휴장과 조기 마감","detail":"뉴욕증권거래소는 현지 11월 26일 휴장하고 27일 오후 1시(미 동부시간)에 조기 마감합니다.","url":"https://www.nyse.com/trade/hours-calendars"}],"updatedAt":"2026-11-26T09:34:25.604Z"},{"asOf":"2026-11-25","title":"코스피 6.16% 급락, 전날 상승분 모두 반납","summary":"11월 25일 코스피는 4,697.51로 마감했습니다. 하루 앞선 미국장에서도 AI·기술주가 약세를 보이며 S&P 500은 0.50% 하락했습니다. VIX는 26.36으로 소폭 내렸지만 대시보드 기준 여전히 높은 수준입니다. 국내에서는 26일 한국은행 금리 결정과 총재의 발언에 주목할 만합니다.","metrics":[{"key":"kospi","date":"2026-11-25","value":4697.51,"previous":5006.03,"source":"연합뉴스","url":"https://www.yna.co.kr/view/AKR20261125133200008?section=economy%2Fall"},{"key":"sp500","date":"2026-11-24","value":7201.09,"previous":7237.17,"source":"AP","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-6cc4e580290aadf304ee316d6d46dd81"},{"key":"usdkrw","date":"2026-11-25","value":1343.2,"previous":1342.4,"source":"연합뉴스 · 서울 외환시장","url":"https://www.yna.co.kr/view/AKR20261125137900002"},{"key":"vix","date":"2026-11-24","value":26.36,"previous":26.62,"source":"Yahoo Finance · Cboe","url":"https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d"}],"news":[{"region":"한국","date":"2026-11-25","source":"연합뉴스","title":"코스피, 하루 만에 5,000선 아래로","impact":"개장 8분 만에 매도 사이드카가 발동됐습니다. 전일 급등 직후 다시 큰 폭으로 밀려 국내 증시의 단기 변동성이 높다는 점을 보여줍니다.","url":"https://www.yna.co.kr/view/AKR20261125133200008?section=economy%2Fall"},{"region":"미국","date":"2026-11-24","source":"AP","title":"미국 기술주 약세, 다우는 0.9% 상승","impact":"나스닥 종합은 1.5% 하락했으나 기술주 밖에서는 상승 종목이 더 많았습니다. 지수 약세를 해석할 때 기술주와 다른 업종의 흐름을 함께 볼 필요가 있습니다.","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-6cc4e580290aadf304ee316d6d46dd81"},{"region":"한국","date":"2026-11-25","source":"연합뉴스","title":"외국인 순매도 속 원·달러 환율 0.8원 상승","impact":"연합뉴스는 국내 주식에서 외국인 자금이 순유출됐다고 보도했습니다. 서울 외환시장 15시 30분 기준 환율은 1,343.20원으로 소폭 움직였습니다.","url":"https://www.yna.co.kr/view/AKR20261125137900002"},{"region":"정책","date":"2026-11-25","source":"한국은행","title":"11월 경제심리지수 99.9로 하락","impact":"제조업과 비제조업 기업심리가 모두 전월보다 약해졌습니다. 26일 금통위가 경기 흐름을 어떻게 평가하는지 확인할 근거입니다.","url":"https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11066975&programType=newsData"}],"watch":[{"title":"11월 26일 한국은행 금리 결정","detail":"기준금리와 함께 성장·물가 전망, 향후 금리 경로에 관한 총재 발언을 확인하세요.","url":"https://www.bok.or.kr/portal/singl/mainEvent/listCldr.do?date=2026-11&menuNo=200035"},{"title":"미국 기술주와 VIX","detail":"기술주의 조정이 이어지는지, VIX가 25 아래로 내려오는지 확인하세요.","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-6cc4e580290aadf304ee316d6d46dd81"},{"title":"미국 추수감사절 거래 일정","detail":"뉴욕증권거래소는 현지 11월 26일 휴장하고 27일에는 미 동부시간 오후 1시에 조기 마감합니다.","url":"https://www.nyse.com/trade/hours-calendars"}],"updatedAt":"2026-11-25T09:32:22.420Z"},{"asOf":"2026-11-24","title":"한·미 증시 급반등, 변동성은 아직 높음","summary":"엔비디아 최고경영자 복귀 보도 이후 미국과 한국 증시가 차례로 크게 올랐습니다. 코스피는 직전 두 거래일 하락분을 일부 만회했고, 미국 변동성지수 VIX는 35.89에서 26.62로 내렸습니다. 하루 반등으로 추세 전환을 판단하기는 이릅니다.","metrics":[{"key":"kospi","date":"2026-11-24","value":5006.03,"previous":4708.54,"source":"연합뉴스","url":"https://www.yna.co.kr/view/AKR20261124085651008","points":[{"date":"2026-11-13","value":5290.53},{"date":"2026-11-16","value":5100.5},{"date":"2026-11-17","value":4968.48},{"date":"2026-11-18","value":5067.44},{"date":"2026-11-19","value":5137.89},{"date":"2026-11-20","value":4869.96},{"date":"2026-11-23","value":4708.54},{"date":"2026-11-24","value":5006.03}]},{"key":"sp500","date":"2026-11-23","value":7237.17,"previous":6910.39,"source":"AP","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-fcdf1bad36b4f81c90cbb0f33a2c5704","points":[{"date":"2026-11-13","value":7561.67},{"date":"2026-11-16","value":7416.59},{"date":"2026-11-17","value":7340.53},{"date":"2026-11-18","value":7323.63},{"date":"2026-11-19","value":7175.83},{"date":"2026-11-20","value":6910.39},{"date":"2026-11-23","value":7237.17}]},{"key":"usdkrw","date":"2026-11-24","value":1342.4,"previous":1345.9,"source":"연합뉴스","url":"https://www.yna.co.kr/view/AKR20261124140400002"},{"key":"vix","date":"2026-11-23","value":26.62,"previous":35.89,"source":"Yahoo Finance","url":"https://finance.yahoo.com/quote/%5EVIX/history/"}],"news":[{"region":"한국","date":"2026-11-24","source":"연합뉴스","title":"코스피 6.32% 반등하며 5,000선 회복","impact":"삼성전자와 SK하이닉스가 각각 약 6.7% 올랐습니다. 반등 폭은 컸지만 직전 두 거래일의 하락분은 모두 회복하지 못했습니다.","url":"https://www.yna.co.kr/view/AKR20261124085651008"},{"region":"미국","date":"2026-11-23","source":"AP","title":"엔비디아 CEO 복귀 소식에 미국 증시 반등","impact":"S&P 500이 4.7%, 나스닥 종합지수가 6.5% 오르며 미국 기술주가 반등을 주도했습니다.","url":"https://apnews.com/article/wall-street-stocks-dow-nasdaq-fcdf1bad36b4f81c90cbb0f33a2c5704"},{"region":"정책","date":"2026-11-24","source":"한국은행","title":"11월 26일 한국은행 통화정책방향 결정회의","impact":"기준금리 결정과 물가·성장 전망은 국내 주식과 원·달러 환율에 영향을 줄 수 있습니다.","url":"https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&syear=2026"}],"watch":[{"title":"급반등 이후 상승세가 이어지는지","detail":"반도체 외 업종과 다음 거래일 흐름을 함께 볼 필요가 있습니다.","url":"https://www.yna.co.kr/view/AKR20261124085651008"},{"title":"한국은행 11월 26일 금리 결정","detail":"기준금리뿐 아니라 향후 물가와 성장에 대한 평가가 관건입니다.","url":"https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&syear=2026"}],"updatedAt":"2026-11-24T10:01:00.585Z"}],"available":true}
+{
+  "briefs": [
+    {
+      "asOf": "2026-12-01",
+      "title": "한·미 주요 시장 지표 자동 집계",
+      "summary": "코스피 4,915.68 (+4.34%, 2026-11-27); S&P 500 7,297.49 (+1.60%, 2026-11-27); 원·달러 1,343.53 (+0.04%, 2026-11-27); VIX 23.81 (-11.16%, 2026-11-27). 환율은 Yahoo 일봉이며 서울 15:30 기준가가 아닙니다. 뉴스와 인과관계는 별도 확인이 필요합니다.",
+      "metrics": [
+        {
+          "key": "kospi",
+          "date": "2026-11-27",
+          "value": 4915.6802,
+          "previous": 4711.21,
+          "points": [
+            {
+              "date": "2026-09-22",
+              "value": 7017.9102
+            },
+            {
+              "date": "2026-09-23",
+              "value": 7080.9199
+            },
+            {
+              "date": "2026-09-28",
+              "value": 6889.7402
+            },
+            {
+              "date": "2026-09-29",
+              "value": 6870.8101
+            },
+            {
+              "date": "2026-09-30",
+              "value": 6838.04
+            },
+            {
+              "date": "2026-10-01",
+              "value": 6971.3501
+            },
+            {
+              "date": "2026-10-02",
+              "value": 7003.7402
+            },
+            {
+              "date": "2026-10-06",
+              "value": 6941.3901
+            },
+            {
+              "date": "2026-10-07",
+              "value": 6803.8999
+            },
+            {
+              "date": "2026-10-08",
+              "value": 6625.9302
+            },
+            {
+              "date": "2026-10-12",
+              "value": 6384.2402
+            },
+            {
+              "date": "2026-10-13",
+              "value": 6035.3501
+            },
+            {
+              "date": "2026-10-14",
+              "value": 6008.8101
+            },
+            {
+              "date": "2026-10-15",
+              "value": 5554.2202
+            },
+            {
+              "date": "2026-10-16",
+              "value": 5668.0498
+            },
+            {
+              "date": "2026-10-19",
+              "value": 5768.0098
+            },
+            {
+              "date": "2026-10-20",
+              "value": 5552.7402
+            },
+            {
+              "date": "2026-10-21",
+              "value": 5735.6602
+            },
+            {
+              "date": "2026-10-22",
+              "value": 5533.77
+            },
+            {
+              "date": "2026-10-23",
+              "value": 5550.2998
+            },
+            {
+              "date": "2026-10-26",
+              "value": 5469.4702
+            },
+            {
+              "date": "2026-10-27",
+              "value": 5638.3398
+            },
+            {
+              "date": "2026-10-28",
+              "value": 6012.4399
+            },
+            {
+              "date": "2026-10-29",
+              "value": 5937.6602
+            },
+            {
+              "date": "2026-10-30",
+              "value": 5730.7402
+            },
+            {
+              "date": "2026-11-02",
+              "value": 5859.0801
+            },
+            {
+              "date": "2026-11-03",
+              "value": 5648.79
+            },
+            {
+              "date": "2026-11-04",
+              "value": 5683.7998
+            },
+            {
+              "date": "2026-11-05",
+              "value": 5383.7998
+            },
+            {
+              "date": "2026-11-06",
+              "value": 5059.6899
+            },
+            {
+              "date": "2026-11-09",
+              "value": 5018.8501
+            },
+            {
+              "date": "2026-11-10",
+              "value": 5239.1299
+            },
+            {
+              "date": "2026-11-11",
+              "value": 5375.3599
+            },
+            {
+              "date": "2026-11-12",
+              "value": 5342.73
+            },
+            {
+              "date": "2026-11-13",
+              "value": 5290.5298
+            },
+            {
+              "date": "2026-11-16",
+              "value": 5100.5
+            },
+            {
+              "date": "2026-11-17",
+              "value": 4968.48
+            },
+            {
+              "date": "2026-11-18",
+              "value": 5067.4399
+            },
+            {
+              "date": "2026-11-19",
+              "value": 5137.8901
+            },
+            {
+              "date": "2026-11-20",
+              "value": 4869.96
+            },
+            {
+              "date": "2026-11-23",
+              "value": 4708.54
+            },
+            {
+              "date": "2026-11-24",
+              "value": 5006.0298
+            },
+            {
+              "date": "2026-11-25",
+              "value": 4697.5098
+            },
+            {
+              "date": "2026-11-26",
+              "value": 4711.21
+            },
+            {
+              "date": "2026-11-27",
+              "value": 4915.6802
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/%5EKS11/history/"
+        },
+        {
+          "key": "sp500",
+          "date": "2026-11-27",
+          "value": 7297.4902,
+          "previous": 7182.7798,
+          "points": [
+            {
+              "date": "2026-09-25",
+              "value": 7743.4102
+            },
+            {
+              "date": "2026-09-28",
+              "value": 7683.6899
+            },
+            {
+              "date": "2026-09-29",
+              "value": 7670.8398
+            },
+            {
+              "date": "2026-09-30",
+              "value": 7651.54
+            },
+            {
+              "date": "2026-10-01",
+              "value": 7666.4502
+            },
+            {
+              "date": "2026-10-02",
+              "value": 7722.7202
+            },
+            {
+              "date": "2026-10-05",
+              "value": 7773.9502
+            },
+            {
+              "date": "2026-10-06",
+              "value": 7818.9302
+            },
+            {
+              "date": "2026-10-07",
+              "value": 7801.77
+            },
+            {
+              "date": "2026-10-08",
+              "value": 7765.3599
+            },
+            {
+              "date": "2026-10-09",
+              "value": 7811.54
+            },
+            {
+              "date": "2026-10-12",
+              "value": 7807.2402
+            },
+            {
+              "date": "2026-10-13",
+              "value": 7805.4502
+            },
+            {
+              "date": "2026-10-14",
+              "value": 7718.9399
+            },
+            {
+              "date": "2026-10-15",
+              "value": 7744.0601
+            },
+            {
+              "date": "2026-10-16",
+              "value": 7659.4399
+            },
+            {
+              "date": "2026-10-19",
+              "value": 7690.73
+            },
+            {
+              "date": "2026-10-20",
+              "value": 7712.5698
+            },
+            {
+              "date": "2026-10-21",
+              "value": 7757.1699
+            },
+            {
+              "date": "2026-10-22",
+              "value": 7663.4302
+            },
+            {
+              "date": "2026-10-23",
+              "value": 7623.6802
+            },
+            {
+              "date": "2026-10-26",
+              "value": 7676.77
+            },
+            {
+              "date": "2026-10-27",
+              "value": 7722.6001
+            },
+            {
+              "date": "2026-10-28",
+              "value": 7743.98
+            },
+            {
+              "date": "2026-10-29",
+              "value": 7720.3901
+            },
+            {
+              "date": "2026-10-30",
+              "value": 7580.0698
+            },
+            {
+              "date": "2026-11-02",
+              "value": 7541.3999
+            },
+            {
+              "date": "2026-11-03",
+              "value": 7568.9199
+            },
+            {
+              "date": "2026-11-04",
+              "value": 7688.6201
+            },
+            {
+              "date": "2026-11-05",
+              "value": 7353.73
+            },
+            {
+              "date": "2026-11-06",
+              "value": 7376.8599
+            },
+            {
+              "date": "2026-11-09",
+              "value": 7549.9399
+            },
+            {
+              "date": "2026-11-10",
+              "value": 7520.9302
+            },
+            {
+              "date": "2026-11-11",
+              "value": 7619.3799
+            },
+            {
+              "date": "2026-11-12",
+              "value": 7592.3999
+            },
+            {
+              "date": "2026-11-13",
+              "value": 7561.6699
+            },
+            {
+              "date": "2026-11-16",
+              "value": 7416.5898
+            },
+            {
+              "date": "2026-11-17",
+              "value": 7340.5298
+            },
+            {
+              "date": "2026-11-18",
+              "value": 7323.6299
+            },
+            {
+              "date": "2026-11-19",
+              "value": 7175.8301
+            },
+            {
+              "date": "2026-11-20",
+              "value": 6910.3901
+            },
+            {
+              "date": "2026-11-23",
+              "value": 7237.1699
+            },
+            {
+              "date": "2026-11-24",
+              "value": 7201.0898
+            },
+            {
+              "date": "2026-11-25",
+              "value": 7182.7798
+            },
+            {
+              "date": "2026-11-27",
+              "value": 7297.4902
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "key": "usdkrw",
+          "date": "2026-11-27",
+          "value": 1343.53,
+          "previous": 1342.97,
+          "points": [
+            {
+              "date": "2026-09-28",
+              "value": 1354.51
+            },
+            {
+              "date": "2026-09-29",
+              "value": 1359.5601
+            },
+            {
+              "date": "2026-09-30",
+              "value": 1350.5
+            },
+            {
+              "date": "2026-10-01",
+              "value": 1356.84
+            },
+            {
+              "date": "2026-10-02",
+              "value": 1360.59
+            },
+            {
+              "date": "2026-10-05",
+              "value": 1342.5601
+            },
+            {
+              "date": "2026-10-06",
+              "value": 1343.75
+            },
+            {
+              "date": "2026-10-07",
+              "value": 1339.74
+            },
+            {
+              "date": "2026-10-08",
+              "value": 1339.08
+            },
+            {
+              "date": "2026-10-09",
+              "value": 1342.99
+            },
+            {
+              "date": "2026-10-12",
+              "value": 1340.84
+            },
+            {
+              "date": "2026-10-13",
+              "value": 1334.13
+            },
+            {
+              "date": "2026-10-14",
+              "value": 1340.3101
+            },
+            {
+              "date": "2026-10-15",
+              "value": 1339.35
+            },
+            {
+              "date": "2026-10-16",
+              "value": 1340.95
+            },
+            {
+              "date": "2026-10-19",
+              "value": 1333.4301
+            },
+            {
+              "date": "2026-10-20",
+              "value": 1330.0
+            },
+            {
+              "date": "2026-10-21",
+              "value": 1323.9399
+            },
+            {
+              "date": "2026-10-22",
+              "value": 1325.59
+            },
+            {
+              "date": "2026-10-23",
+              "value": 1325.99
+            },
+            {
+              "date": "2026-10-26",
+              "value": 1321.76
+            },
+            {
+              "date": "2026-10-27",
+              "value": 1324.77
+            },
+            {
+              "date": "2026-10-28",
+              "value": 1326.8101
+            },
+            {
+              "date": "2026-10-29",
+              "value": 1340.34
+            },
+            {
+              "date": "2026-10-30",
+              "value": 1337.98
+            },
+            {
+              "date": "2026-11-02",
+              "value": 1325.52
+            },
+            {
+              "date": "2026-11-03",
+              "value": 1344.8101
+            },
+            {
+              "date": "2026-11-04",
+              "value": 1342.9
+            },
+            {
+              "date": "2026-11-05",
+              "value": 1340.0699
+            },
+            {
+              "date": "2026-11-06",
+              "value": 1356.34
+            },
+            {
+              "date": "2026-11-09",
+              "value": 1362.7
+            },
+            {
+              "date": "2026-11-10",
+              "value": 1343.84
+            },
+            {
+              "date": "2026-11-11",
+              "value": 1341.91
+            },
+            {
+              "date": "2026-11-12",
+              "value": 1336.26
+            },
+            {
+              "date": "2026-11-13",
+              "value": 1333.78
+            },
+            {
+              "date": "2026-11-16",
+              "value": 1333.25
+            },
+            {
+              "date": "2026-11-17",
+              "value": 1335.67
+            },
+            {
+              "date": "2026-11-18",
+              "value": 1333.01
+            },
+            {
+              "date": "2026-11-19",
+              "value": 1330.4
+            },
+            {
+              "date": "2026-11-20",
+              "value": 1334.79
+            },
+            {
+              "date": "2026-11-23",
+              "value": 1344.3101
+            },
+            {
+              "date": "2026-11-24",
+              "value": 1341.02
+            },
+            {
+              "date": "2026-11-25",
+              "value": 1342.65
+            },
+            {
+              "date": "2026-11-26",
+              "value": 1342.97
+            },
+            {
+              "date": "2026-11-27",
+              "value": 1343.53
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/KRW%3DX/history/"
+        },
+        {
+          "key": "vix",
+          "date": "2026-11-27",
+          "value": 23.81,
+          "previous": 26.8,
+          "points": [
+            {
+              "date": "2026-09-28",
+              "value": 16.07
+            },
+            {
+              "date": "2026-09-29",
+              "value": 16.04
+            },
+            {
+              "date": "2026-09-30",
+              "value": 16.34
+            },
+            {
+              "date": "2026-10-01",
+              "value": 16.39
+            },
+            {
+              "date": "2026-10-02",
+              "value": 15.31
+            },
+            {
+              "date": "2026-10-05",
+              "value": 15.52
+            },
+            {
+              "date": "2026-10-06",
+              "value": 15.01
+            },
+            {
+              "date": "2026-10-07",
+              "value": 15.08
+            },
+            {
+              "date": "2026-10-08",
+              "value": 15.41
+            },
+            {
+              "date": "2026-10-09",
+              "value": 14.84
+            },
+            {
+              "date": "2026-10-12",
+              "value": 15.21
+            },
+            {
+              "date": "2026-10-13",
+              "value": 15.27
+            },
+            {
+              "date": "2026-10-14",
+              "value": 16.87
+            },
+            {
+              "date": "2026-10-15",
+              "value": 16.46
+            },
+            {
+              "date": "2026-10-16",
+              "value": 19.99
+            },
+            {
+              "date": "2026-10-19",
+              "value": 18.44
+            },
+            {
+              "date": "2026-10-20",
+              "value": 17.31
+            },
+            {
+              "date": "2026-10-21",
+              "value": 16.68
+            },
+            {
+              "date": "2026-10-22",
+              "value": 19.03
+            },
+            {
+              "date": "2026-10-23",
+              "value": 19.45
+            },
+            {
+              "date": "2026-10-26",
+              "value": 18.39
+            },
+            {
+              "date": "2026-10-27",
+              "value": 17.52
+            },
+            {
+              "date": "2026-10-28",
+              "value": 16.91
+            },
+            {
+              "date": "2026-10-29",
+              "value": 17.2
+            },
+            {
+              "date": "2026-10-30",
+              "value": 19.42
+            },
+            {
+              "date": "2026-11-02",
+              "value": 21.15
+            },
+            {
+              "date": "2026-11-03",
+              "value": 20.83
+            },
+            {
+              "date": "2026-11-04",
+              "value": 16.61
+            },
+            {
+              "date": "2026-11-05",
+              "value": 28.18
+            },
+            {
+              "date": "2026-11-06",
+              "value": 25.64
+            },
+            {
+              "date": "2026-11-09",
+              "value": 19.92
+            },
+            {
+              "date": "2026-11-10",
+              "value": 19.46
+            },
+            {
+              "date": "2026-11-11",
+              "value": 17.49
+            },
+            {
+              "date": "2026-11-12",
+              "value": 18.7
+            },
+            {
+              "date": "2026-11-13",
+              "value": 19.3
+            },
+            {
+              "date": "2026-11-16",
+              "value": 22.91
+            },
+            {
+              "date": "2026-11-17",
+              "value": 25.46
+            },
+            {
+              "date": "2026-11-18",
+              "value": 24.56
+            },
+            {
+              "date": "2026-11-19",
+              "value": 28.44
+            },
+            {
+              "date": "2026-11-20",
+              "value": 35.89
+            },
+            {
+              "date": "2026-11-23",
+              "value": 26.62
+            },
+            {
+              "date": "2026-11-24",
+              "value": 26.36
+            },
+            {
+              "date": "2026-11-25",
+              "value": 28.29
+            },
+            {
+              "date": "2026-11-26",
+              "value": 26.8
+            },
+            {
+              "date": "2026-11-27",
+              "value": 23.81
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+        }
+      ],
+      "news": [],
+      "watch": [
+        {
+          "title": "한국은행 경제통계",
+          "detail": "금리·환율 공식 자료 확인",
+          "url": "https://ecos.bok.or.kr/"
+        },
+        {
+          "title": "금융위원회 보도자료",
+          "detail": "시장 관련 정책 원문 확인",
+          "url": "https://www.fsc.go.kr/no010101"
+        },
+        {
+          "title": "한국거래소 정보데이터시스템",
+          "detail": "국내 증시 거래일 및 수급 확인",
+          "url": "https://data.krx.co.kr/"
+        }
+      ],
+      "updatedAt": "2026-11-30T16:51:46.810725Z"
+    },
+    {
+      "asOf": "2026-11-27",
+      "title": "외국인 매수에 코스피 4.34% 상승, 코스닥 8.13% 급등",
+      "summary": "11월 27일 코스피는 4,915.68로 마감했습니다. 외국인이 유가증권시장에서 약 1.13조 원 순매수했고 반도체 대형주가 동반 상승했습니다. 증시안정펀드 가동 기대가 보도됐으며, 금융위가 공식 확인한 것은 기존 조치의 이행 점검입니다. 미국 26일 추수감사절 휴장으로 S&P 500과 VIX는 각각 25일 정규장 종가를 표시합니다.",
+      "metrics": [
+        {
+          "key": "kospi",
+          "date": "2026-11-27",
+          "value": 4915.68,
+          "previous": 4711.21,
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261127120451008"
+        },
+        {
+          "key": "usdkrw",
+          "date": "2026-11-27",
+          "value": 1337.9,
+          "previous": 1342.7,
+          "source": "연합뉴스 · 서울 외환시장",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261127127600002"
+        },
+        {
+          "key": "sp500",
+          "date": "2026-11-25",
+          "value": 7182.78,
+          "previous": 7201.09,
+          "source": "AP",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09"
+        },
+        {
+          "key": "vix",
+          "date": "2026-11-25",
+          "value": 28.29,
+          "previous": 26.36,
+          "source": "Cboe",
+          "url": "https://www.cboe.com/data/quotes/vix/metrics/"
+        }
+      ],
+      "news": [
+        {
+          "region": "한국",
+          "date": "2026-11-27",
+          "source": "연합뉴스",
+          "title": "외국인 1조 1,299억 원 순매수, 코스피 4,900선 회복",
+          "impact": "삼성전자와 SK하이닉스가 각각 4.55%, 5.41% 올랐고 코스닥은 8.13% 상승했습니다. 외국인과 기관의 동반 매수가 지수 상승을 뒷받침했습니다.",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261127120451008"
+        },
+        {
+          "region": "정책",
+          "date": "2026-11-27",
+          "source": "금융위원회",
+          "title": "관계기관, 증시안정조치 이행 점검",
+          "impact": "금융위는 기존 조치의 이행과 공매도 동향을 점검했다고 밝혔습니다. 이날 증안펀드 가동은 시장 기대 요인으로 보도됐으며, 실제 집행 여부는 별도 발표를 봐야 합니다.",
+          "url": "https://www.fsc.go.kr/no010101/88256"
+        },
+        {
+          "region": "한국",
+          "date": "2026-11-27",
+          "source": "연합뉴스",
+          "title": "원·달러 1,337.90원, 전일 대비 4.80원 하락",
+          "impact": "연합뉴스는 증시 반등과 월말 수출업체의 달러 매도를 원화 강세에 힘을 보탠 요인으로 해석했습니다.",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261127127600002"
+        },
+        {
+          "region": "미국",
+          "date": "2026-11-27",
+          "source": "AP",
+          "title": "미국 증시 재개 앞두고 아시아 주요 증시 상승",
+          "impact": "AP는 AI 관련주 매수가 주요 지수를 지지하는 가운데 미국의 추가 관세 계획이 변수로 남았다고 보도했습니다.",
+          "url": "https://apnews.com/article/c7ef10c1dbc5fa09668bd4fe0729c613"
+        }
+      ],
+      "watch": [
+        {
+          "title": "미국 11월 27일 조기 마감",
+          "detail": "뉴욕증권거래소는 현지 오후 1시(한국시간 28일 오전 3시)에 마감합니다. 반도체주와 VIX의 정규장 종가를 확인할 시점입니다.",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        },
+        {
+          "title": "증안펀드 관련 후속 발표",
+          "detail": "금융당국의 점검 이후 실제 가동 여부, 집행 규모와 시점이 공식 발표되는지 확인할 만합니다.",
+          "url": "https://www.fsc.go.kr/no010101/88256"
+        },
+        {
+          "title": "외국인 매수 지속 여부",
+          "detail": "이번 반등을 이끈 외국인 순매수가 이어지는지, 반도체 외 업종도 강세를 유지하는지 살펴볼 만합니다.",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261127120451008"
+        }
+      ],
+      "updatedAt": "2026-11-27T09:29:23.051Z"
+    },
+    {
+      "asOf": "2026-11-26",
+      "title": "한은 기준금리 3.25%로 인상, 코스피 소폭 반등",
+      "summary": "11월 26일 코스피는 장중 2.56%까지 올랐으나 0.29% 상승으로 마쳤습니다. 한국은행은 기준금리를 0.25%p 인상했습니다. 미국 11월 25일 장에서는 S&P 500이 0.25% 내리고 VIX는 28.29로 올라 변동성이 높은 수준을 이어갔습니다.",
+      "metrics": [
+        {
+          "key": "kospi",
+          "date": "2026-11-26",
+          "value": 4711.21,
+          "previous": 4697.51,
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261126145451008"
+        },
+        {
+          "key": "usdkrw",
+          "date": "2026-11-26",
+          "value": 1342.7,
+          "previous": 1343.2,
+          "source": "연합뉴스 · 서울 외환시장",
+          "url": "https://www.yna.co.kr/view/AKR20261126095751002"
+        },
+        {
+          "key": "sp500",
+          "date": "2026-11-25",
+          "value": 7182.78,
+          "previous": 7201.09,
+          "source": "AP",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09"
+        },
+        {
+          "key": "vix",
+          "date": "2026-11-25",
+          "value": 28.29,
+          "previous": 26.36,
+          "source": "Yahoo Finance · Cboe",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+        }
+      ],
+      "news": [
+        {
+          "region": "한국",
+          "date": "2026-11-26",
+          "source": "연합뉴스",
+          "title": "코스피 반등 폭 장 막판 축소",
+          "impact": "정규장 거래대금은 약 12.3조원으로 지난해 12월 24일 이후 최저였습니다. 반등이 이어지는지는 거래대금과 외국인 수급을 함께 확인할 만합니다.",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261126145451008"
+        },
+        {
+          "region": "미국",
+          "date": "2026-11-25",
+          "source": "AP",
+          "title": "S&P 500, 장중 3.2% 하락 후 낙폭 축소",
+          "impact": "AI 관련주가 이틀째 약세를 보였고 나스닥도 0.6% 내렸습니다. 다우는 0.3% 올라 주요 지수의 방향이 엇갈렸습니다.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09"
+        },
+        {
+          "region": "정책",
+          "date": "2026-11-26",
+          "source": "한국은행",
+          "title": "금통위, 기준금리 3.00%에서 3.25%로 인상",
+          "impact": "한국은행은 물가가 당분간 목표를 웃돌 것으로 봤습니다. 추가 인상 가능성은 국내 채권금리와 금리에 민감한 주식의 변수입니다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y"
+        },
+        {
+          "region": "정책",
+          "date": "2026-11-26",
+          "source": "한국은행",
+          "title": "한은, 2027년 한국 성장률 4.1% 전망",
+          "impact": "한국은행은 반도체 수출 호조를 성장 전망의 근거로 들면서 글로벌 AI 투자와 지정학적 리스크를 불확실성으로 꼽았습니다.",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?depth=201265&menuNo=201265&nttId=11067101&programType=newsData&relate=Y"
+        }
+      ],
+      "watch": [
+        {
+          "title": "국내 국고채 금리와 원·달러 환율",
+          "detail": "금리 인상 이후 단기 국고채 금리와 원·달러 환율이 어느 방향으로 움직이는지 확인하세요.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y"
+        },
+        {
+          "title": "코스피 반등의 지속 여부",
+          "detail": "외국인 순매도가 완화되는지, 거래대금이 회복되는지 확인하세요.",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261126145451008"
+        },
+        {
+          "title": "미국 추수감사절 휴장과 조기 마감",
+          "detail": "뉴욕증권거래소는 현지 11월 26일 휴장하고 27일 오후 1시(미 동부시간)에 조기 마감합니다.",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ],
+      "updatedAt": "2026-11-26T09:34:25.604Z"
+    },
+    {
+      "asOf": "2026-11-25",
+      "title": "코스피 6.16% 급락, 전날 상승분 모두 반납",
+      "summary": "11월 25일 코스피는 4,697.51로 마감했습니다. 하루 앞선 미국장에서도 AI·기술주가 약세를 보이며 S&P 500은 0.50% 하락했습니다. VIX는 26.36으로 소폭 내렸지만 대시보드 기준 여전히 높은 수준입니다. 국내에서는 26일 한국은행 금리 결정과 총재의 발언에 주목할 만합니다.",
+      "metrics": [
+        {
+          "key": "kospi",
+          "date": "2026-11-25",
+          "value": 4697.51,
+          "previous": 5006.03,
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261125133200008?section=economy%2Fall"
+        },
+        {
+          "key": "sp500",
+          "date": "2026-11-24",
+          "value": 7201.09,
+          "previous": 7237.17,
+          "source": "AP",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6cc4e580290aadf304ee316d6d46dd81"
+        },
+        {
+          "key": "usdkrw",
+          "date": "2026-11-25",
+          "value": 1343.2,
+          "previous": 1342.4,
+          "source": "연합뉴스 · 서울 외환시장",
+          "url": "https://www.yna.co.kr/view/AKR20261125137900002"
+        },
+        {
+          "key": "vix",
+          "date": "2026-11-24",
+          "value": 26.36,
+          "previous": 26.62,
+          "source": "Yahoo Finance · Cboe",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d"
+        }
+      ],
+      "news": [
+        {
+          "region": "한국",
+          "date": "2026-11-25",
+          "source": "연합뉴스",
+          "title": "코스피, 하루 만에 5,000선 아래로",
+          "impact": "개장 8분 만에 매도 사이드카가 발동됐습니다. 전일 급등 직후 다시 큰 폭으로 밀려 국내 증시의 단기 변동성이 높다는 점을 보여줍니다.",
+          "url": "https://www.yna.co.kr/view/AKR20261125133200008?section=economy%2Fall"
+        },
+        {
+          "region": "미국",
+          "date": "2026-11-24",
+          "source": "AP",
+          "title": "미국 기술주 약세, 다우는 0.9% 상승",
+          "impact": "나스닥 종합은 1.5% 하락했으나 기술주 밖에서는 상승 종목이 더 많았습니다. 지수 약세를 해석할 때 기술주와 다른 업종의 흐름을 함께 볼 필요가 있습니다.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6cc4e580290aadf304ee316d6d46dd81"
+        },
+        {
+          "region": "한국",
+          "date": "2026-11-25",
+          "source": "연합뉴스",
+          "title": "외국인 순매도 속 원·달러 환율 0.8원 상승",
+          "impact": "연합뉴스는 국내 주식에서 외국인 자금이 순유출됐다고 보도했습니다. 서울 외환시장 15시 30분 기준 환율은 1,343.20원으로 소폭 움직였습니다.",
+          "url": "https://www.yna.co.kr/view/AKR20261125137900002"
+        },
+        {
+          "region": "정책",
+          "date": "2026-11-25",
+          "source": "한국은행",
+          "title": "11월 경제심리지수 99.9로 하락",
+          "impact": "제조업과 비제조업 기업심리가 모두 전월보다 약해졌습니다. 26일 금통위가 경기 흐름을 어떻게 평가하는지 확인할 근거입니다.",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11066975&programType=newsData"
+        }
+      ],
+      "watch": [
+        {
+          "title": "11월 26일 한국은행 금리 결정",
+          "detail": "기준금리와 함께 성장·물가 전망, 향후 금리 경로에 관한 총재 발언을 확인하세요.",
+          "url": "https://www.bok.or.kr/portal/singl/mainEvent/listCldr.do?date=2026-11&menuNo=200035"
+        },
+        {
+          "title": "미국 기술주와 VIX",
+          "detail": "기술주의 조정이 이어지는지, VIX가 25 아래로 내려오는지 확인하세요.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6cc4e580290aadf304ee316d6d46dd81"
+        },
+        {
+          "title": "미국 추수감사절 거래 일정",
+          "detail": "뉴욕증권거래소는 현지 11월 26일 휴장하고 27일에는 미 동부시간 오후 1시에 조기 마감합니다.",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ],
+      "updatedAt": "2026-11-25T09:32:22.420Z"
+    },
+    {
+      "asOf": "2026-11-24",
+      "title": "한·미 증시 급반등, 변동성은 아직 높음",
+      "summary": "엔비디아 최고경영자 복귀 보도 이후 미국과 한국 증시가 차례로 크게 올랐습니다. 코스피는 직전 두 거래일 하락분을 일부 만회했고, 미국 변동성지수 VIX는 35.89에서 26.62로 내렸습니다. 하루 반등으로 추세 전환을 판단하기는 이릅니다.",
+      "metrics": [
+        {
+          "key": "kospi",
+          "date": "2026-11-24",
+          "value": 5006.03,
+          "previous": 4708.54,
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261124085651008",
+          "points": [
+            {
+              "date": "2026-11-13",
+              "value": 5290.53
+            },
+            {
+              "date": "2026-11-16",
+              "value": 5100.5
+            },
+            {
+              "date": "2026-11-17",
+              "value": 4968.48
+            },
+            {
+              "date": "2026-11-18",
+              "value": 5067.44
+            },
+            {
+              "date": "2026-11-19",
+              "value": 5137.89
+            },
+            {
+              "date": "2026-11-20",
+              "value": 4869.96
+            },
+            {
+              "date": "2026-11-23",
+              "value": 4708.54
+            },
+            {
+              "date": "2026-11-24",
+              "value": 5006.03
+            }
+          ]
+        },
+        {
+          "key": "sp500",
+          "date": "2026-11-23",
+          "value": 7237.17,
+          "previous": 6910.39,
+          "source": "AP",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-fcdf1bad36b4f81c90cbb0f33a2c5704",
+          "points": [
+            {
+              "date": "2026-11-13",
+              "value": 7561.67
+            },
+            {
+              "date": "2026-11-16",
+              "value": 7416.59
+            },
+            {
+              "date": "2026-11-17",
+              "value": 7340.53
+            },
+            {
+              "date": "2026-11-18",
+              "value": 7323.63
+            },
+            {
+              "date": "2026-11-19",
+              "value": 7175.83
+            },
+            {
+              "date": "2026-11-20",
+              "value": 6910.39
+            },
+            {
+              "date": "2026-11-23",
+              "value": 7237.17
+            }
+          ]
+        },
+        {
+          "key": "usdkrw",
+          "date": "2026-11-24",
+          "value": 1342.4,
+          "previous": 1345.9,
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261124140400002"
+        },
+        {
+          "key": "vix",
+          "date": "2026-11-23",
+          "value": 26.62,
+          "previous": 35.89,
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+        }
+      ],
+      "news": [
+        {
+          "region": "한국",
+          "date": "2026-11-24",
+          "source": "연합뉴스",
+          "title": "코스피 6.32% 반등하며 5,000선 회복",
+          "impact": "삼성전자와 SK하이닉스가 각각 약 6.7% 올랐습니다. 반등 폭은 컸지만 직전 두 거래일의 하락분은 모두 회복하지 못했습니다.",
+          "url": "https://www.yna.co.kr/view/AKR20261124085651008"
+        },
+        {
+          "region": "미국",
+          "date": "2026-11-23",
+          "source": "AP",
+          "title": "엔비디아 CEO 복귀 소식에 미국 증시 반등",
+          "impact": "S&P 500이 4.7%, 나스닥 종합지수가 6.5% 오르며 미국 기술주가 반등을 주도했습니다.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-fcdf1bad36b4f81c90cbb0f33a2c5704"
+        },
+        {
+          "region": "정책",
+          "date": "2026-11-24",
+          "source": "한국은행",
+          "title": "11월 26일 한국은행 통화정책방향 결정회의",
+          "impact": "기준금리 결정과 물가·성장 전망은 국내 주식과 원·달러 환율에 영향을 줄 수 있습니다.",
+          "url": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&syear=2026"
+        }
+      ],
+      "watch": [
+        {
+          "title": "급반등 이후 상승세가 이어지는지",
+          "detail": "반도체 외 업종과 다음 거래일 흐름을 함께 볼 필요가 있습니다.",
+          "url": "https://www.yna.co.kr/view/AKR20261124085651008"
+        },
+        {
+          "title": "한국은행 11월 26일 금리 결정",
+          "detail": "기준금리뿐 아니라 향후 물가와 성장에 대한 평가가 관건입니다.",
+          "url": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&syear=2026"
+        }
+      ],
+      "updatedAt": "2026-11-24T10:01:00.585Z"
+    }
+  ],
+  "available": true
+}
