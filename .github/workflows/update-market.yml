@@ -1,8 +1,11 @@
 name: Update market radar
 on:
   schedule:
-    - cron: '0 22 * * 0-4'
-    - cron: '30 9 * * 1-5'
+    # KST weekdays: 07:13, 08:43, 18:37, 19:47 (backup runs)
+    - cron: '13 22 * * 0-4'
+    - cron: '43 23 * * 0-4'
+    - cron: '37 9 * * 1-5'
+    - cron: '47 10 * * 1-5'
   workflow_dispatch:
   push:
     branches: [main]
@@ -17,21 +20,21 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh]')
         with:
           python-version: '3.12'
-      - if: github.event_name != 'push'
+      - if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh]')
         run: pip install 'yfinance>=0.2.65,<2' exchange-calendars lxml requests feedparser
-      - if: github.event_name != 'push'
+      - if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh]')
         run: |
           python -m py_compile scripts/update_market.py scripts/update_news.py
           python scripts/update_market.py
       - name: Commit updated briefing
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh]')
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
