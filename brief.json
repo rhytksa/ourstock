@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-04",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 8건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,518.27 (2026-12-03); S&P 500 7,405.98 (2026-12-03); 원·달러 1,327.48 (2026-12-02); VIX 18.46 (2026-12-03). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,518.27 (2026-12-03); S&P 500 7,405.98 (2026-12-03); 원·달러 1,327.48 (2026-12-02); VIX 18.46 (2026-12-03). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -794,10 +794,18 @@
         {
           "region": "한국",
           "date": "2026-12-04",
-          "source": "강릉뉴스",
-          "title": "[증시분석] 코스피 5,518.27 마감…6거래일 연속 상승, 5,500선 회복",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdEFlYlc2MkZEVlFHeGpOT2dJWktRYmUtRmhaSXRwb20tT3k1Zlp2Yy1wSXlUVFhtdXZfQnMtWmlhN1QyWFVSOXV3LUlFYnVHS3RfOTk3MlVPZEs3WjZWUzEwMlBnUkRwdm5nSVdVZw?oc=5"
+          "source": "www.ebn.co.kr",
+          "title": "뉴욕증시 기술주 반등에도 혼조…코스피 외국인 수급이 관건",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tNktZaDBldk42WU1OVFhEb1RndDdzeTBHSnBMdHo2TVc2ckkwTzY1ZVRxU1owSXY3TVJKX0Qza1FCbkZHelNVOFk5Ync5M3p0MnFFNnNWWDVDNWQ3a3ZMZ2NEVFcxMXlK?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-04",
+          "source": "YTN",
+          "title": "젠슨 황 청문회에 뉴욕 증시 혼조 마감...엔비디아 주가 -0.76% 하락",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWVxaW5NNkpldGhxdlBYRHoyYWxJMnNLd1g4ME5oa1lGczZrajNLY0RYNGdIRHlrM1F5TEwxQl85aFN6SVNpQUUxUnF5YmRFdFVmSkt0al9fQTF4LWc?oc=5"
         },
         {
           "region": "미국",
@@ -814,6 +822,14 @@
           "title": "[속보]뉴욕증시, 혼조 마감…S&P500·나스닥 ↑",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00NXM0RnhnRjdCanVhNUhuemJUX1VYSFpDQXFyZEhWaVFScHJNQnU0WERmcXJ3TEx2S29vTEx1YlJ3US1acDJhQjg1YlR2blctNlRUWnd3M1RZa1lqRTZnTg?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-04",
+          "source": "글로벌이코노믹",
+          "title": "[뉴욕증시] AI 보안 쇼크·엔비디아 약세에도 나스닥 84P 상승",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTF9xX255NnpKbmFwSmV0eHhzUUdqcVhIeUZQMWR2ZGJFNFBCNG9qcUNrOXhIenNYNkEwaHRzT0w0WlJjaXBMTGRNWFpYdzB5NFp6QzFYdlhkZDR1V29vS3hzeDF4VDdLX1RocXh2aTlkT1dZc2FUQllCY3dpMEx1TTVYUE9LMlBl?oc=5"
         },
         {
           "region": "정책",
@@ -849,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-03T21:31:11.786453Z"
+      "updatedAt": "2026-12-03T22:20:00.209534Z"
     },
     {
       "asOf": "2026-12-03",
