@@ -786,18 +786,18 @@
         {
           "region": "한국",
           "date": "2026-12-04",
-          "source": "KBS 뉴스",
-          "title": "코스피, 7거래일 만에 하락 마감…삼전·닉스 6% 넘게 떨어져",
+          "source": "연합뉴스TV",
+          "title": "[속보] 코스피, 5.01% 내린 5,241.55 마감",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JLUREdTU1WW02d1llNnltdTh1dkJrbkV6SVdaMnFpMWM1ZFp2ajJzLUZZX2pYa0FhRXB6SEgxU1M2aU56Znh0dDB2azBBQWIyREVGUmsydDV4UUU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVnlxeGRiVlQteEtPT2N5eV9QSC1NdEdBeFEtbXp3T0VWVEcxMmpQUExaYWlmR1NYeEs0ZWNvbTFVWjZJRkhzZ0VBLWRrNjI5YVJmWWRDV3FkOHMyemhjVHFzdnpoTVU?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-04",
-          "source": "한겨레",
-          "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓",
+          "source": "연합뉴스",
+          "title": "상승세 타던 코스피 '오픈AI 암초'에 급락마감…반등세 꺾이나(종합)",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZHd1NjFaRG5XMm12dEp0Rmc2Q1hNQ1dWeGFiTmxldTdrTDdzX1RwcG5xdzlZY0x3YUVXcDMwMFlkeW1Sb2NKdEdTeWwyM3NuS29KekRPRzRyQknSAWBBVV95cUxOVW4wUnctRDMxUEdJWmNOR2duaHVRU1hvLXlkR0JRalYxQVhHTXRDbzNuSWFFWG01MzhUM1E0LV9jZ0NCamotY0VHeGRZd0d2S2NPbEdzNEI3bDBreDlVUTQ?oc=5"
         },
         {
           "region": "미국",
@@ -806,6 +806,14 @@
           "title": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yU0lwUzBsdklDQWJSa2JFV3JMTlExVXhwNUFWaHJMQjZLNFJaRGxYMVJGcXhzVnF2RHJaY3ktYk5OLXZMSkxxR2NlMmdlT2dkeVRJSV9fSjVxQWkxYXhUVzZGLTRKT3lmNWpLYU9EZWpYX1NWMWU5WtIBeEFVX3lxTE1yU0lwUzBsdklDQWJSa2JFV3JMTlExVXhwNUFWaHJMQjZLNFJaRGxYMVJGcXhzVnF2RHJaY3ktYk5OLXZMSkxxR2NlMmdlT2dkeVRJSV9fSjVxQWkxYXhUVzZGLTRKT3lmNWpLYU9EZWpYX1NWMWU5Wg?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-05",
+          "source": "블록미디어",
+          "title": "엔비디아 8% 하락에 나스닥 2%↓…비트코인 4.9만달러대",
+          "impact": "자동 분류: 환율 변동은 외국인 수급과 수출기업 실적에 영향을 줄 수 있습니다. 실제 환율과 업종별 움직임을 비교할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hNXZERzkwRGluX1RQZFRWS2lHcVhONWxYNl81aElBYmdiUFg1UnotQy1rV2FiTDRzMWJpRjJxYlc1N1FtVnpTREFlV3RyUC16Y3ZYY0dFdXI?oc=5"
         },
         {
           "region": "미국",
@@ -822,14 +830,6 @@
           "title": "엔비디아와 오픈AI가 새로운 AI 불안감을 부추기면서 나스닥 지수가 하락했다",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ka19xUzQyUVp3NTk5WlVXN0Y0My0wdUhGLWpBeUlXVEE3cVZaWlp5aDVtcy02U2xwV3A2ZFY2NkdnQmhrc3d4d1RvZGttWTlJVmxrbW9rRDhCSVJGUlFFN0lGbU1jQVU4cmRPYVI4dWk2Q1Q5am5qOA?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-05",
-          "source": "CBC뉴스",
-          "title": "[속보]AMD 8%대 추락, 마이크론도 비상...반도체 관련주 비상, 뉴욕증시 혼조세",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NVRncGk1aEFoRjZkMUVKajZXajFBTFdKaW1oUEtyVXpmdjhXSFprZk9wR3JBOERCcVd3bzZ2eHJwYkxQemRDc1NyNXJNQ3dlejhqV0hRcGZ3M3FVMmJoZktmbWk1b29X?oc=5"
         },
         {
           "region": "정책",
@@ -865,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-04T18:18:24.706127Z"
+      "updatedAt": "2026-12-04T19:27:37.834611Z"
     },
     {
       "asOf": "2026-12-04",
