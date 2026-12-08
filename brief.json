@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-08",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 9건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,241.55 (2026-12-04); S&P 500 7,222.54 (2026-12-07); 원·달러 1,316.39 (2026-12-04); VIX 23.26 (2026-12-07). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,241.55 (2026-12-04); S&P 500 7,222.54 (2026-12-07); 원·달러 1,315.91 (2026-12-07); VIX 23.26 (2026-12-07). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -387,14 +387,10 @@
         },
         {
           "key": "usdkrw",
-          "date": "2026-12-04",
-          "value": 1316.39,
-          "previous": 1325.58,
+          "date": "2026-12-07",
+          "value": 1315.91,
+          "previous": 1316.39,
           "points": [
-            {
-              "date": "2026-10-05",
-              "value": 1342.5601
-            },
             {
               "date": "2026-10-06",
               "value": 1343.75
@@ -570,6 +566,10 @@
             {
               "date": "2026-12-04",
               "value": 1316.39
+            },
+            {
+              "date": "2026-12-07",
+              "value": 1315.91
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -770,34 +770,34 @@
         {
           "region": "한국",
           "date": "2026-12-08",
-          "source": "뉴스핌",
-          "title": "[AI MY 증시전망] 메모리 고점론 재부상…코스피 하락 출발 전망",
+          "source": "Chosunbiz",
+          "title": "DB證 \"반도체 이후 종목 장세 대비…코스닥·바이오 주목할 때\"",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XM1hHS0ZvOEVleWFVc3RQc3BYVFZsUXp1S1d1eFZULUI1ZkZWVmVzVzBaMXczSGJ0TDl3S2xxenZ4ekVQekZ5OHdjTnYtYVlNYkUtQk9HU3hYMElu?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYURjUWxCR1NMdVR0Z3pRSnp1bkV6Y29FSHpsSExXRzFpcGQ1RTU4Q1FnYVdWcTNsNjZIbXI4NEdRSlp1RWNxeG1jTkE1WTQxcU9kYmVpVzhLbEFHYUJvc3QzUmxOWDBWOEZhOXEtbFZBNlAtck1PYVBlTlVYMDNDS2pMdXpRMGhW?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-08",
-          "source": "뉴시스",
-          "title": "[오늘의 증시]美반도체 4%↓·삼전닉스 목표가 하향…코스피 또 하락?",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Hd2c0ejBkRzJydlNxbmF3ZnVGRjZUVzR5MW1qdWE0aFZhZlAyaUJaUUNiQ09tc3NlUWZzTS1DYTlIMGdKbE5DN3hfck1MbklwU1B6WUlOV09rLWZ4VmlrbtIBeEFVX3lxTE5rRkpLLWpjanZMbk5fRjZsaUhoQkhGYmxOUEVZaXNEQVNWQVhlem9IQnM4aVNuZUsxeS1SVnZPQWtlclpiVVgtSGdldGlPYXhtRlJoTW96SXdwSVFVQ0hiZGF6ZEltS19iNVZkaWNsWnk3U3B2YzlkcQ?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-08",
-          "source": "CEO Economy",
-          "title": "[증시 마감] 코스피 0.34% 내린 5,223.94 마감… 2거래일 연속 하락",
+          "source": "머니투데이",
+          "title": "코스피 반등, 외인 손에 달렸다",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKQnNuX3NTRmNUcEw2OWtRWWtHcjVRQlozbjZiZDU1V0tyc21xYi1jYnB6SEJDNEdpbFJvU3FOb1g2dFBSaEQ2dzVQS3B3UFVOWDJwQUl4QVNtWmY4V2UwMjVRMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56alYxX0VXMGlOT1pwM0NQS0pXbzlET2ZhbUR4WUJ1SXNEb2hmQTFwTDVSMDVLSXJxX3hqek02Wm9HbEl0U0RWVThYZ09XVHduVVF4RkpTeGtXejJzQ2ZsN1dqMzU1UDdu0gFuQVVfeXFMUG85elcyNXZFeVZTMW9rNTZpaEpjaHIwOGxTX1h2YThQN2M0VnhueTUyZ0hFYmNzNkFHSXFDLXBFM1Ffc0IwM0pEaEdKTi16ZklQRVFnbU1oQjBYdzd4WXVRcFJOMTk1RENPMnZ5b3c?oc=5"
         },
         {
           "region": "한국",
-          "date": "2026-12-07",
-          "source": "시사저널e",
-          "title": "[e마켓클로징] 엔비디아 악재에 반도체↓···코스피 이틀째 하락",
+          "date": "2026-12-08",
+          "source": "이데일리",
+          "title": "\"번스타인, 메모리 피크아웃 전망…코스피, 반도체 중심 약세 출발\"",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZWVCeUZKdmJ6cGNiQUhyUHUtaEhsT2JUMjZXb0xkRWoxbjk0N216YXpGb2tRU0djNXhMbEFZemdoc0I0UzRabWhCZ2lNYnA2ZTU2aUp3TFV3czV3MnNXcEZhVFM0Vm1wTnNZMGRHbno5dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGdLb0M0V19BUW0tUjBPQ21mSTg4ODdPVHZVLWE2MjJ2akNaTXVfanRuM2p1NFpidkpkeDVzTXd3VkEwZzRndTRhTlc0RFNDRER3dmJuZUFSM014bS1iZVkwRjBQbDc0WmdGQU12UXhDRjhuY25FVFBUUGg2QUdDRg?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-08",
+          "source": "경북매일",
+          "title": "美 반도체·테슬라 급락…코스피 약세 출발 전망",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uQWRzWGJsaUVRS05RdnQ5M1hzTC1Wb2VFVmJkaTJqQ2FsanNjcng5WEIzb1pGUzNkZjZlMEFCQ3drYi1MaHhQd2pyUng0THJSVE5ra0dyei1ydw?oc=5"
         },
         {
           "region": "미국",
@@ -818,26 +818,34 @@
         {
           "region": "미국",
           "date": "2026-12-08",
-          "source": "글로벌이코노믹",
-          "title": "[뉴욕증시] 엔비디아·테슬라 투매로 나스닥 360P 하락",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1ljRVZhZmFuZXJiM2FDM2lTZ0M2YnJERkFXNS0xQlRZS3hFTm1OX3doRldyRDN2R0QwWlY4blJjRjY0clZQaTFtZjl6TmVZTGM5eUZwWmZ6aE9Sdk0xNzVFcEFHbjdmMDRtM01fVW1tZDlrdTRGSF91cml6U1hlQWNOMUQ?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-08",
           "source": "연합뉴스",
           "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwOGszQ1VCdnJyMVNCWlBaaHc0QXE3V1JieVgxR0V6VXAzS096UkRhcHNCY1Nsa01CZ0pJT2puNVM4c1FoYUIyS3R6cTBUWXcwRUJudzROaGhsRHfSAWBBVV95cUxNU19Qa1FkUHlqQTlNZEZtaU9qU3AwZkZNSUc0TjZsOVhnUWc0a0dIWHR5YWx5MmFXRHg5YlNHSTJLNnlIeWpLdlQ4WEZxM3Zsb2xjcmFuaVdvTDhrTFhyUS0?oc=5"
         },
         {
+          "region": "미국",
+          "date": "2026-12-08",
+          "source": "MBC 뉴스",
+          "title": "뉴욕증시, 테슬라-스페이스X 합병 무산에 하락 마감",
+          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zbEg5a1g1MkotdU16X01RaGUzaHJTdlY4cW92S0JIZ3NiQ2JNMjJmQ2pDb01JN29Td2xtczBGaG1PM1REOFdoaGtEWTItZnZYRF9MdFl2WHluZEstRXdmVDFJbHRrZEVjN1VPS05TajVOT1lxdl9ibG5B0gF6QVVfeXFMTVhuZExqckFkUC1ZNGd5akZHcC1aSXpxcTNXci1CaTlWQ0xMWEVqTlNXcEFSc1REMFM5aldRbmpoRXlsTVFGcnYzc2F1eUF0bFVMdGdJUnAzVHljUWIzSlJ2NHdjd0dBY3ZiQkYxaXN6MjFvVXdCME12cEE?oc=5"
+        },
+        {
           "region": "공시",
           "date": "2026-12-08",
           "source": "금감원 DART",
-          "title": "(유가)LIG디펜스앤에어로스페이스 - 단일판매ㆍ공급계약체결(자율공시)",
-          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800001"
+          "title": "(코스닥)메타바이오메드 - 자기주식취득결과보고서",
+          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000004"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-08",
+          "source": "금감원 DART",
+          "title": "(기타)대신한화밸류애드제1호일반사모부동산투자회사 - 최대주주등의주식보유변동",
+          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000002"
         }
       ],
       "watch": [
@@ -857,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-07T23:12:22.509097Z"
+      "updatedAt": "2026-12-08T00:03:41.100728Z"
     },
     {
       "asOf": "2026-12-07",
