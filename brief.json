@@ -786,18 +786,34 @@
         {
           "region": "한국",
           "date": "2026-12-08",
+          "source": "머니투데이",
+          "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-08",
           "source": "MBC 뉴스",
           "title": "'하락 출발' 코스피, 비반도체 강세에 2% 반등 마감‥코스닥 3% 상승",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5md0hZdFdWM3ZjaEYwNm9ZUEdmV3BULXo4cnJXbDZYMXE0c0FEQ05tNzhhNF9aaHFFWVVPMkk2eVBBY2dpVFBBTndGeWxXb1VFbTY4ZVE4c3RuZGFXeDY3WTdSNG5ZM0ZwdUJfMTJBVWxyMEhl0gF0QVVfeXFMTnljSWN5T3pJeUxPSVF0VFhBWmgxUWVkOUw5RjcybUExczNJY2x2dFFnb2NwTG1tOExrUkQ4bjZNay1mdUNQdHhEb1J6Yy0zbkkta1J0cEpOUHV6eDU3X0QydG5yVFhHM2wyWmtaUEd4bDBqczU?oc=5"
         },
         {
-          "region": "한국",
-          "date": "2026-12-08",
-          "source": "머니투데이",
-          "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+          "region": "미국",
+          "date": "2026-12-09",
+          "source": "연합인포맥스",
+          "title": "[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cmh3NjNhSHRuN2hDbzl1SUt1T2gtcDgzVjhha1BFa3BXR3FrUHM3VTlpbXQ2dlBHdC14N3R4QW9WOGRrNkN1bmJFTV8wYU9Vc0JjcS1TWkx5RTRENUZNVExaak52T2hKOUcwUnpDTEE?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-09",
+          "source": "뉴스핌",
+          "title": "뉴욕증시, 연준 회의 결과 주목하며 상승 마감…나스닥 0.84%↑",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ETWJfSXBFMWRYVUFqRkd2RjFqTlY3M2hnc2JmWDZfcmE4S21td0t1M0VVbTNsM2lVZHl3dl90Q1U3Ni1RMU1FSVAweXNpUmt5dFVWRngzZm4tNjZO?oc=5"
         },
         {
           "region": "미국",
@@ -810,26 +826,10 @@
         {
           "region": "미국",
           "date": "2026-12-09",
-          "source": "연합인포맥스",
-          "title": "[뉴욕증시-1보] 반도체 비껴간 매수세…3대 지수 동반 강세 마감",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MVGdYTjVOSmtNX3lFNDQtRGZiWGxONHROcHhYaEJuWVQ0bEZncHVSTHJuVF9qM0dLUmNCamRiQkJSYktlTGZ5NzYwZHVvY1JXN2MyNDFOMEVBWWk5R1FSSEtSY3dtYXNCdUhMaFpjQXk?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-09",
-          "source": "이투데이",
-          "title": "[속보] 뉴욕증시, 기술주 반등에 상승 마감⋯나스닥 0.84%↑",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtVzNneUFPUFhEQ2VNRkdjZ2VndnRtN0N6a3dRbnl4YlJnWW55bXJQc0V0US1yVHZPaUY0emI4SVJZZnNLUUxpNU9adGJBa3g1aE5wTw?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-09",
-          "source": "아시아경제",
-          "title": "[속보]뉴욕증시, 기술주 강세에 일제히 상승 마감",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xN0pnUTEzTldfcjVfN2RiTUJxNWEwUUNqbUUza2JScXpmOWN4Q2h2aFBGckFIM1kybEtGTFdQdzdSNW5TTFdXSVhpMkkwZFVSOGEyQXVOTTVqS3g3TmFaTA?oc=5"
+          "source": "뉴스1",
+          "title": "[뉴욕마감]연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZeEpGSWltZ3RvZkRfbkpiOTBZRFVvbER3S00wbGxWU2I0MVZWT1I0ZWdkYmZMTHlBY3hYelBsXzZNenU0N0JFd2F5UEVhNnYzYWF2Wkp5MTQ?oc=5"
         }
       ],
       "watch": [
@@ -849,7 +849,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-08T21:32:26.548436Z"
+      "updatedAt": "2026-12-08T22:05:29.132974Z"
     },
     {
       "asOf": "2026-12-08",
