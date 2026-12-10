@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-10",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 금감원 DART, 미국 SEC. 코스피 5,260.88 (2026-12-09); S&P 500 7,258.07 (2026-12-09); 원·달러 1,317.26 (2026-12-09); VIX 20.73 (2026-12-09). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 12건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,260.88 (2026-12-09); S&P 500 7,258.07 (2026-12-09); 원·달러 1,317.26 (2026-12-09); VIX 20.73 (2026-12-09). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -770,50 +770,34 @@
         {
           "region": "한국",
           "date": "2026-12-10",
-          "source": "전남일보|진일보",
-          "title": "美 연준, 내년에도 금리 올리나…코스피, 외국인 이탈·반도체주 '긴장'",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PYXB4eFY1a3hFYWQ5cE5kSERFakdZR2R3dngxdElnalB1S2NDYldvaDZxV0h3akV3ZUVOVVVDak1TbHl6SzUxX25aYzJHS2dlRk5YWEtYNmg0aFBfOHgwZGhoQWIteG1nSk5SaEs0VQ?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-10",
-          "source": "뉴스핌",
-          "title": "[모닝 리포트] \"코스피 단기 등락보다 반도체 주도 회복에 주목\"",
+          "source": "뉴스토마토",
+          "title": "코스피, 반도체 훈풍에 2%대 상승…외국인·기관 순매수",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3NzNqSEQtVjMzVFRVdUJqYjRFUkFYUExOQWJIWnUzdDdfY0NiS3EzTlkwSUdGOHhHZHVJcFpSLWFsdkNoMnFhU1A4UmJkcGU3NURBUzY0M3pOeGxI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fMnVwQmZvV0U2Z0ItYVBOemVvVm9EUlh0UkZUclBPOWM5Z2ZfTm5wYnIwZ0xtZGQyVlA3VTczUDM0MFF0STVWeUtKZjBXYkxxdGpfSlFwcU1KQnpqT2kwdA?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-10",
-          "source": "증권일보",
-          "title": "코스피, 저평가에도 반도체·외국인 편중 부담...美주식 더 매력적 보고서 나와",
+          "source": "매일경제 마켓",
+          "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSjFMb2F5MzF0ak13MXYyckhmak9pNEJzM0JyVFBjZlJEdmdYYXdQQ2l0T01OeFJxTjhkTWtmanAybnl4WWpmZmUtVjJtdnUyTnc?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-10",
+          "source": "연합인포맥스",
+          "title": "코스피, FOCM 불확실성 완화·반도체 상승 속 2%대 상승",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15YzQyYzlycmZURndka2xPTzFNU1VDNnVPZGFDZnk4S0pVdFNoX2pkd3NabklZVGU5UnE1UTg3OTZVLUZHS01CWGFJYWFjb1pGRm1yc3UyUkZzWlV6WHhHZg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSXhTbUpPRWFmWHd4Yy1pYzFaNGtYcmdtUUhfeGV1NzgtS2Y0bmtfOE9ZYjlQNUoxTnVDTkRNbnZfeUlYdGgybzhpMzBOajNNUHFyUmJPSzBNandMV1RjTmFkanZzQUdYdmFtRmxkM3U?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-10",
-          "source": "녹색경제신문",
-          "title": "엔비디아 반등에도 외국인 나흘째 '팔자'…코스피, FOMC·네 마녀의 날 시험대",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15blNZUWpsYVJKdVZKQUl6UmIxT0JucW13NTc4eGpQb0MwYTN0dVpObS1ZVi15MHZ0Y0J3LS1mcXFCNVRaUm1XbUNWOWhXZDFoaF9HdVQ4c29CZjJnWFZEd3k4ZThrakhY?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-10",
-          "source": "조선일보",
-          "title": "뉴욕증시, 장 막판 낙폭 만회… 나스닥 1.5% 하락 딛고 상승 마감",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdpa1FycWdXcTNheXE2RkNNQzhuYUFtOURzSDNtUzBsNkNGakdEdGc2WEpKWE82Tml1NkFEME1tbFpmWnJWRjRpbGhqUWxnNDFqdVJva01mejBOZTdrVTExRXBPeW5saHVVSE9Ra3BLbzJ6VzlxOXBwak1aZmNwS0NKajJlT3ln?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-10",
-          "source": "연합뉴스",
-          "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZXNsLWtEci1YdmhXYklna2p0cDY5QnByQmdON1h5dFM5MWE1RjZCQjJSTEdzLUZRQ1ppT2VtSTFVYndxektnLUh5ZGY2LU9NZUlVZW5sLUlvNEHSAWBBVV95cUxNb2NJcXBQamtibVZUVGJlU2pUU2RPcXhwaHhXc2syTEVWcWVvcnozdEhKRmNfWFhLelAtc3Y1RkpocDR1S0x4M3llT25FY29EeWNPQkFDV3ZhRVN4aUdBZ2g?oc=5"
+          "source": "인더스트리뉴스",
+          "title": "코스피, 3%대 급등 출발해 5400선 회복…외국인·기관 동반 매수",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDRkJjaE4ya3JDRkRWZV9JQjZRaTVXMzQ0NGF0eG42d2xna1JkTVo0dGV1MjhKQmlub1Myb0oyYjhLSWdhejNuZmlrVzFPejcyLTFSYWpVVWRLWUZ4YUdSV1RYRkRMeE1xQTJRZXV2LVgtUQ?oc=5"
         },
         {
           "region": "미국",
@@ -826,10 +810,26 @@
         {
           "region": "미국",
           "date": "2026-12-10",
-          "source": "연합뉴스 한민족센터",
-          "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
+          "source": "연합뉴스",
+          "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
           "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdGh1QVVnMnJkWVRIOF9Ya0lUREIzUFNIT25KNmNPMk03RXpUSnh0b1pBQlNvRW9mNThkMFlkU3BHeUNXNUVLQTVCUlV2cDB4eVA2SVlJbVRWdXFCR2FRenJJd0dqRmxBZFNudGQ3T016UDFM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZXNsLWtEci1YdmhXYklna2p0cDY5QnByQmdON1h5dFM5MWE1RjZCQjJSTEdzLUZRQ1ppT2VtSTFVYndxektnLUh5ZGY2LU9NZUlVZW5sLUlvNEHSAWBBVV95cUxNb2NJcXBQamtibVZUVGJlU2pUU2RPcXhwaHhXc2syTEVWcWVvcnozdEhKRmNfWFhLelAtc3Y1RkpocDR1S0x4M3llT25FY29EeWNPQkFDV3ZhRVN4aUdBZ2g?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-10",
+          "source": "조선일보",
+          "title": "뉴욕증시, 장 막판 낙폭 만회… 나스닥 1.5% 하락 딛고 상승 마감",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdpa1FycWdXcTNheXE2RkNNQzhuYUFtOURzSDNtUzBsNkNGakdEdGc2WEpKWE82Tml1NkFEME1tbFpmWnJWRjRpbGhqUWxnNDFqdVJva01mejBOZTdrVTExRXBPeW5saHVVSE9Ra3BLbzJ6VzlxOXBwak1aZmNwS0NKajJlT3ln?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-10",
+          "source": "뉴스핌",
+          "title": "뉴욕증시, 연준 추가 인상 시사에 출렁...장 막판 낙폭 되돌려 보합 마감",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3Ym5oOFlGTDktclgtM2tnZGJSZk5zcU43MjZfMnZNUVhDUFhlQmg2WjNkSVp5TkdCVWREal9MTlU0c0RDTmZQTzBtdnhHTmFFczZkVXltVk9oN1BJ?oc=5"
         },
         {
           "region": "정책",
@@ -846,6 +846,22 @@
           "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOM",
           "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-10",
+          "source": "금감원 DART",
+          "title": "(코스닥)에이직랜드 - 단일판매ㆍ공급계약체결",
+          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900124"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-10",
+          "source": "금감원 DART",
+          "title": "(코스닥)휴비츠 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000066"
         }
       ],
       "watch": [
@@ -865,7 +881,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-10T00:19:33.478628Z"
+      "updatedAt": "2026-12-10T01:07:58.609119Z"
     },
     {
       "asOf": "2026-12-09",
