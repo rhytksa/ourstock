@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-10",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "뉴스·공시 9건 수집. 일부 출처 접속 실패: 국내 증시, 금융위원회, 미국 SEC. 코스피 5,351.09 (2026-12-10); S&P 500 7,258.07 (2026-12-09); 원·달러 1,317.26 (2026-12-09); VIX 20.73 (2026-12-09). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 13건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,351.09 (2026-12-10); S&P 500 7,258.07 (2026-12-09); 원·달러 1,317.26 (2026-12-09); VIX 20.73 (2026-12-09). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -770,50 +770,34 @@
         {
           "region": "한국",
           "date": "2026-12-10",
-          "source": "뉴스토마토",
-          "title": "코스피, 반도체 훈풍에 2%대 상승…외국인·기관 순매수",
+          "source": "한국경제",
+          "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fMnVwQmZvV0U2Z0ItYVBOemVvVm9EUlh0UkZUclBPOWM5Z2ZfTm5wYnIwZ0xtZGQyVlA3VTczUDM0MFF0STVWeUtKZjBXYkxxdGpfSlFwcU1KQnpqT2kwdA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uQTZGYTd0UlJ5VUZxcjg2V24wdVFTVWh1YnJ1dGxaSDVRV09yVG5GUGthZ0R3b3c0SXRqTHZlS3FqcWZHTV9DbUw0Q2s3SmJkU2RKd3FicFhnZw?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-10",
-          "source": "매일경제 마켓",
-          "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSjFMb2F5MzF0ak13MXYyckhmak9pNEJzM0JyVFBjZlJEdmdYYXdQQ2l0T01OeFJxTjhkTWtmanAybnl4WWpmZmUtVjJtdnUyTnc?oc=5"
+          "source": "뉴스핌",
+          "title": "[마감시황] 3% 급등했던 코스피…외국인 '팔자'에 5351.09 마감",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xREo4MjRIOGEteU8yaFBMQjFkR2dZeF9wWEhfVmlIanZSejh3ZUNtczVVcGtyZFpqS2w4OHo1VlIxTWkzTjBqdHpGMUNFOWxPR1lVWGpnRS1jbkpQ?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-10",
+          "source": "시사저널e",
+          "title": "[e마켓클로징] 반도체 훈풍에 코스피 5350선, 상승폭 절반 반납 |",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QbDFMNDJadF9hTmdRbjFYVDgtemIzM3Bva0ZBUGxjcms5enNXNjJaU1VqTXJqcjdPRkJtYVNvRHFUT3d0Vng5ekRmbGlaekVWYVRrQ3VzQ2FDemEzbl9vQUZhSGRDbnB3THZ3cGtlNkgzaXcycnc?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-10",
           "source": "연합인포맥스",
-          "title": "코스피, FOCM 불확실성 완화·반도체 상승 속 2%대 상승",
+          "title": "코스피, 반도체 호조에 1.71% 상승한 5,351.09 마감",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSXhTbUpPRWFmWHd4Yy1pYzFaNGtYcmdtUUhfeGV1NzgtS2Y0bmtfOE9ZYjlQNUoxTnVDTkRNbnZfeUlYdGgybzhpMzBOajNNUHFyUmJPSzBNandMV1RjTmFkanZzQUdYdmFtRmxkM3U?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-10",
-          "source": "인더스트리뉴스",
-          "title": "코스피, 3%대 급등 출발해 5400선 회복…외국인·기관 동반 매수",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDRkJjaE4ya3JDRkRWZV9JQjZRaTVXMzQ0NGF0eG42d2xna1JkTVo0dGV1MjhKQmlub1Myb0oyYjhLSWdhejNuZmlrVzFPejcyLTFSYWpVVWRLWUZ4YUdSV1RYRkRMeE1xQTJRZXV2LVgtUQ?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-10",
-          "source": "연합뉴스",
-          "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZXNsLWtEci1YdmhXYklna2p0cDY5QnByQmdON1h5dFM5MWE1RjZCQjJSTEdzLUZRQ1ppT2VtSTFVYndxektnLUh5ZGY2LU9NZUlVZW5sLUlvNEHSAWBBVV95cUxNb2NJcXBQamtibVZUVGJlU2pUU2RPcXhwaHhXc2syTEVWcWVvcnozdEhKRmNfWFhLelAtc3Y1RkpocDR1S0x4M3llT25FY29EeWNPQkFDV3ZhRVN4aUdBZ2g?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-10",
-          "source": "연합뉴스TV",
-          "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIV3RpZkQ4R01CeXdEeXQ5RXFJSWV4RjFmVG90bkh2c3RLN3NvUXF4TGVZZk1MMWtCLXJJYnN4Qi1udmxrSUJKUk96NHRKbWRQa1l2Z3VrcExrckJCWkd6NHhoOUsxREU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uRkVtTGppNTF0MUUxcVZnOUFKR04wc2gyM0Y2OW1POWNCVnk2S1Y3Mk5FV1pRNUdSSW1LQVlsYU1TaTBkQVFBSk9XbW50cER2ajlJNllzNTlGNG9uOUlJUjZCT3JaS1F5RlRjVF9KcEdOcHlI0gF0QVVfeXFMT25GRW1Mamk1MXQxRTFxVmc5QUpHTjBzaDIzRjY5bU85Y0JWeTZLVjcyTkVXWlE1R1JJbUtBWWxhTVNpMGRBUUFKT1dtbnRwRHZqOUk2WXM1OUY0b245SUlSNkJPclpLUXlGVGNUX0pwR05weUg?oc=5"
         },
         {
           "region": "미국",
@@ -830,6 +814,22 @@
           "title": "뉴욕증시, 연준 금리 인상에 보합권 마감…다우 0.01%↓",
           "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zOFFFeWd6RTB5TENpQlVnVl9YOVB0WDZSMGh2aGVuZjNqaWhwZlJxa0ZwejVFRGFraWJGbmh3N0IySTVpNzNDLXY1YW5YWmpla0NiR1JjNVlnZw?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-10",
+          "source": "연합인포맥스",
+          "title": "S&P500 선물, 연준 금리 인상 소화하며 하락…美 국채금리 혼조 |",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdk5fNEVjYlgtbWY2UUdTUVhHdHZCTG44RkM1TVNZNVQzWXlscEhnbXVWNGtjb1VDUGc0Q29GQVRVT1Z6amVheVYxZWFoU0RMYXNFaG9MSEEzbDJDbjNOM29XdkQ1SWc0UzhlV1dOZElQS2xF?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-10",
+          "source": "연합뉴스",
+          "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZXNsLWtEci1YdmhXYklna2p0cDY5QnByQmdON1h5dFM5MWE1RjZCQjJSTEdzLUZRQ1ppT2VtSTFVYndxektnLUh5ZGY2LU9NZUlVZW5sLUlvNEHSAWBBVV95cUxNb2NJcXBQamtibVZUVGJlU2pUU2RPcXhwaHhXc2syTEVWcWVvcnozdEhKRmNfWFhLelAtc3Y1RkpocDR1S0x4M3llT25FY29EeWNPQkFDV3ZhRVN4aUdBZ2g?oc=5"
         },
         {
           "region": "정책",
@@ -889,7 +889,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-10T10:21:16.695755Z"
+      "updatedAt": "2026-12-10T11:35:04.824910Z"
     },
     {
       "asOf": "2026-12-09",
