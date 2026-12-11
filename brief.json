@@ -794,10 +794,10 @@
         {
           "region": "한국",
           "date": "2026-12-11",
-          "source": "뉴스핌",
-          "title": "[마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감",
+          "source": "한국경제",
+          "title": "또 덮친 '검은 금요일'…코스피 5%대 급락해 5064 마감",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oMXlnN25RdjN6VGE5cHg5YmlseE00NEhjNnNvTFA2c1Q3Ql9QMkRFeHpuTHlubC03cVI5SS1Yd1hpNmFZSk1XaWcxdGZpUk1BWVJXRU5VbXMtd1cy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yWDZ3MmdLSFU4a2ptaXdnY3dRTWJ4RE81V1JnMWpIT3hnbzdtSHctSlM0Qm9NZFJMWWlZNHo1LTFGM0wzcGlaamtBRW9RbURLOWQ1V1lfVVRUUQ?oc=5"
         },
         {
           "region": "미국",
@@ -897,7 +897,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-11T11:32:45.639479Z"
+      "updatedAt": "2026-12-11T12:20:58.608607Z"
     },
     {
       "asOf": "2026-12-10",
