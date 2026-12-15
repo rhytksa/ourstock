@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-15",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "뉴스·공시 12건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,010.04 (2026-12-15); S&P 500 6,984.58 (2026-12-14); 원·달러 1,323.32 (2026-12-14); VIX 24.61 (2026-12-14). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 금감원 DART, 미국 SEC. 코스피 5,010.04 (2026-12-15); S&P 500 6,984.58 (2026-12-14); 원·달러 1,323.32 (2026-12-14); VIX 24.61 (2026-12-14). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -768,44 +768,52 @@
       ],
       "news": [
         {
+          "region": "공시",
+          "date": "2026-12-15",
+          "source": "금감원 DART",
+          "title": "(유가)에이피알 - [기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000266"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-15",
+          "source": "금감원 DART",
+          "title": "(유가)HS애드 - 기타안내사항(안내공시) (배당기준일 안내)",
+          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215801172"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-15",
+          "source": "연합뉴스TV",
+          "title": "코스피, 외국인 매도에 급락…5,000선 턱걸이",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45c2RTX1Q0NVVxMm53WlV6eHdDaVJzSVc3SUN3V3p1S05ySDhBUTd4X2F5clBEQ2dTTTNLejhMX1VLbVQtdUJSM0ZSTEt2V3VMbDJER0gzQ1dCR0VqZkVuT1c5OTFMeFk?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-15",
+          "source": "MBC 뉴스",
+          "title": "코스피, 2.36% 하락 마감‥막판 반등하며 '5천피' 턱걸이",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIMDl5cHNiRXNmZ3ZKYzVNdG1SWG5MVWdpUmJOWUxoT21HbG9xYzdaYlBZM09UeUFWRkFZTUVBM1ZBak9saDJWLWVsUWtEMFZMem4zYkxmVndVaUE1eEQybHIwWFNDa2pjRkQ5TzBvTUZoNnZBTmc?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-15",
+          "source": "머니투데이",
+          "title": "개인·외국인 '팔자'에 상승폭 줄인 코스피, 1%대 상승 마감",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2TFBXS0w3Qkk5VnYyS2RDTldtMTRMWkZONUxpV25nU25nNTdHYm9UWUhNZTNvV3JtNXRaaTBfMzAycnR6LWRHMnNyUnBrSFlCM1N6a0lnVlJrUTladnhQTXV4dWtSX1dl0gFuQVVfeXFMUDBXeC1HUWI1M21mWUtha1FFZTlQVUozTjBIblU2VjBfdjlKdHNNWlk1cEdmcktENWtvNzBQRXhfcW81WVBBYnhYYXItY0hrNnYtdGtsTEttcURuR0NEekJscXlBd01HNk1XRFpGU0E?oc=5"
+        },
+        {
           "region": "한국",
           "date": "2026-12-15",
           "source": "중앙일보",
           "title": "코스피, 외국인 2조 매도에 장중 4900선 아래로",
           "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WZ24yZVVPWXBqenAxLWhvc2NXNnZ5ME5GMEg2Qjd6bGNXaVFSQno5eGhoUVpZSEtQWEcxQ1BYMDhJbmNzNjF5NkpGaUJxTmJSU1cwYlJB?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-15",
-          "source": "연합뉴스TV",
-          "title": "코스피, 외국인 ’팔자’에 급락…5,000선 하회",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQl9KZ2JPbVpyTFlzMWxDV0xoYndJX0Z3Nmg0RHlhanBDSTU2RFNZNlVob2VWU0lZQzNiblRGbG02RkRuZDN2bWVaUzlVVTVUbms4el9aRlVVdVllRlRmU1FHcUNvVms?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-15",
-          "source": "브릿지경제",
-          "title": "[마감시황] 코스피, 외국인 2.8조원 순매도에 2.36% 하락…5000선 턱걸이",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWEhNRHU3ODk5cUxraFQySk41UFlqZ19IbmZoUE5lZEp0MThveWJuWE9weGI2QWk1X0RpUmVRaGRWOUp1NmFpemk3Y0F0WjJTV09uVlBubVc2UQ?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-15",
-          "source": "매일일보",
-          "title": "외국인 2.8조 매도에 휘청...코스피, 5000선 겨우 지켰다 [마감시황]",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jaXJKclZzR2xZeF9DcXpRX0Z1dnRrVVRuQUZUd2x3Y2d3MDl5NUYtbUtRRVRGT0dsMExiLXU3cVRUVFVaRTh3bmJ0RUFPRlRFMlpHZmlsc0Z3ME10TG9DbmlvNU4?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-15",
-          "source": "연합뉴스TV",
-          "title": "뉴욕증시, 기술주·은행주 약세에 1%대↓…엔비디아 19개월만에 최저",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TM0VoT1FNdHlqOUx6d1dJYmM0Y3J1ZVpleHl4Zm02RFdZX1UwLWlET2EzVDAyMXJJTTJKZ1l4U3RSYktCcEVEUy11c3dmZnNJa0hnYlJhTUhaSGEyREZ2cGxzSGY2SFE?oc=5"
         },
         {
           "region": "미국",
@@ -818,18 +826,26 @@
         {
           "region": "미국",
           "date": "2026-12-15",
-          "source": "한국경제",
-          "title": "뉴욕증시 1%대 하락…오라클 장 마감 후 강세 [월가 업&다운]",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWHluMzFrSFhmcUdoZWlRSzlEZjl0R0VkekszMzljR2R2YnljVkdxSnlDZlBiSEk1R0RTemh2ME9LQUw1MnBzdFpYUUFGaVNQZUR5Zy1VSlBnQQ?oc=5"
+          "source": "연합뉴스TV",
+          "title": "뉴욕증시, 기술주·은행주 약세에 1%대↓…엔비디아 19개월만에 최저",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TM0VoT1FNdHlqOUx6d1dJYmM0Y3J1ZVpleHl4Zm02RFdZX1UwLWlET2EzVDAyMXJJTTJKZ1l4U3RSYktCcEVEUy11c3dmZnNJa0hnYlJhTUhaSGEyREZ2cGxzSGY2SFE?oc=5"
         },
         {
           "region": "미국",
           "date": "2026-12-15",
-          "source": "M이코노미뉴스",
-          "title": "AI 투자·고금리 우려에 뉴욕증시 일제히 하락...엔비디아 시총 3조달러 붕괴",
-          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PVzB0ckhJeDdHY2E2VmxUbVFzb3otelJfOFk2UHJNczladV9TZ2NlWXRRS3VoSi02d29ZQ212RmZIY1l5S0w3TVAtU2g3bVpEcE9PMlNQU3BxOUV5Vk02d0JUTXFCOE0?oc=5"
+          "source": "한양경제",
+          "title": "[뉴욕 증시] AI 투자·사이버 공격 불안감↑… 3대 지수 일제히 하락 마감",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4cURtMTlqdnZCVHZIMUVJNVU3bFZ3YW1HWE1ocENJYWh3b195LXVYWVhDd2QyVi1IYmFEanEwWTlKWXk3UmdBMFk5WGhoMFVmWWt3OHRUMVdCWGVhdEQ5ZkxBV09XaGVfeXI1QTRQMGNmdw?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-15",
+          "source": "연합인포맥스",
+          "title": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\"",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBYUpLNzBiVU1fMjVlRFlGWW5jREZLZmpIU1YzTldQSUVxWWNMcjNNRVBJa3h2aDgyaGVqdlFRVUpzaXFjd002ZTk4dF9wSDFyNVM0bHI5czdBRUYxcWtMMjlscXFTc3dEdl9zRVUzT0E2VE5G0gF0QVVfeXFMUEFhSks3MGJVTV8yNWVEWUZZbmNERktmakhTVjNOV1BJRXFZY0xyM01FUElreHZoODJoZWp2UVFVSnNpcWN3TTZlOTh0X3BIMXI1UzRscjlzN0FFRjFxa0wyOWxxcVNzd0R2X3NFVTNPQTZUTkY?oc=5"
         },
         {
           "region": "정책",
@@ -846,22 +862,6 @@
           "title": "2026년 11월 수출입물가지수 및 무역지수(잠정)",
           "impact": "자동 분류: 물가·고용 지표는 통화정책 기대와 채권금리의 변수입니다. 발표치와 시장 예상치를 비교할 필요가 있습니다.",
           "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067771&menuNo=200690"
-        },
-        {
-          "region": "공시",
-          "date": "2026-12-15",
-          "source": "금감원 DART",
-          "title": "(유가)에이피알 - [기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
-          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000266"
-        },
-        {
-          "region": "공시",
-          "date": "2026-12-15",
-          "source": "금감원 DART",
-          "title": "(유가)HS애드 - 기타안내사항(안내공시) (배당기준일 안내)",
-          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215801172"
         }
       ],
       "watch": [
@@ -881,7 +881,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-15T06:58:32.562450Z"
+      "updatedAt": "2026-12-15T07:58:24.641488Z"
     },
     {
       "asOf": "2026-12-14",
