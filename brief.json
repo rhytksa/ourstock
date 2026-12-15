@@ -770,6 +770,14 @@
         {
           "region": "한국",
           "date": "2026-12-16",
+          "source": "동아일보",
+          "title": "2조8200억 팔아치운 외국인, 코스피 장중 4900 무너져",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55VE1HNzVnZmtuclE4Y2ZKR0IyOUNtb3p3WFlVN1JIall5R1lfNWZJRDBlMG5ya21mSGFmY3d1SFhZeDllc0JsMGxIcmI4cjRqbURxQnhiS0o5MmMxZXp6dkJtbWg4Mmt6Ukw5VkdPdS03eTd5aUHSAWZBVV95cUxNdXNmTzVCYTdMQ3h3bnB3cmx6cDFYeHRlNWJfb0l0TjdRbnByaFpCOFJ0LTN0N0swTTQ1VUVZd09feHZGdXIxZkpKY3c5NW45U3ZFWmdOeWdYdGxUMGlmU0xjM2pNbFE?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-16",
           "source": "머니투데이",
           "title": "AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로",
           "impact": "자동 분류: 물가·고용 지표는 통화정책 기대와 채권금리의 변수입니다. 발표치와 시장 예상치를 비교할 필요가 있습니다.",
@@ -785,19 +793,19 @@
         },
         {
           "region": "한국",
-          "date": "2026-12-16",
-          "source": "동아일보",
-          "title": "2조8200억 팔아치운 외국인, 코스피 장중 4900 무너져",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55VE1HNzVnZmtuclE4Y2ZKR0IyOUNtb3p3WFlVN1JIall5R1lfNWZJRDBlMG5ya21mSGFmY3d1SFhZeDllc0JsMGxIcmI4cjRqbURxQnhiS0o5MmMxZXp6dkJtbWg4Mmt6Ukw5VkdPdS03eTd5aUHSAWZBVV95cUxNdXNmTzVCYTdMQ3h3bnB3cmx6cDFYeHRlNWJfb0l0TjdRbnByaFpCOFJ0LTN0N0swTTQ1VUVZd09feHZGdXIxZkpKY3c5NW45U3ZFWmdOeWdYdGxUMGlmU0xjM2pNbFE?oc=5"
-        },
-        {
-          "region": "한국",
           "date": "2026-12-15",
           "source": "연합뉴스TV",
-          "title": "코스피, 외국인 매도에 급락…5,000선 턱걸이",
+          "title": "외국인 2조 매도 폭탄…코스피 5,000선 턱걸이",
           "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45c2RTX1Q0NVVxMm53WlV6eHdDaVJzSVc3SUN3V3p1S05ySDhBUTd4X2F5clBEQ2dTTTNLejhMX1VLbVQtdUJSM0ZSTEt2V3VMbDJER0gzQ1dCR0VqZkVuT1c5OTFMeFk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdHZMMGg5SlRER0dBdmdGU05VZGZualFBQTZucTBvZ2RhUDFWT3lmWkJhaE5IV3NKZEhkQzR4V281YUl1dndERmdpRC1sZXZaSFVDUXhSMDV3V0tnS2ZhSTJXSk5rcEk?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-16",
+          "source": "뉴스핌",
+          "title": "[미국 특징주] JP모간·제프리스, S&P500 목표치 줄하향… \"연준·AI 리스크 경계\"",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxNjNFZmpPUnlSVEFLaVhSMkJuMk40WUMtWXlFZHl1WWdLb3hmbGt1b1UtdHo4T0ZzOGJzNE10bkMyRVZoUHNjRVViSHlDQ2JfUmg4cTZRNTc1MnNf?oc=5"
         },
         {
           "region": "미국",
@@ -822,14 +830,6 @@
           "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락",
           "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-15",
-          "source": "한양경제",
-          "title": "[뉴욕 증시] AI 투자·사이버 공격 불안감↑… 3대 지수 일제히 하락 마감",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4cURtMTlqdnZCVHZIMUVJNVU3bFZ3YW1HWE1ocENJYWh3b195LXVYWVhDd2QyVi1IYmFEanEwWTlKWXk3UmdBMFk5WGhoMFVmWWt3OHRUMVdCWGVhdEQ5ZkxBV09XaGVfeXI1QTRQMGNmdw?oc=5"
         },
         {
           "region": "정책",
@@ -865,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-15T16:00:22.750008Z"
+      "updatedAt": "2026-12-15T17:03:56.968714Z"
     },
     {
       "asOf": "2026-12-15",
