@@ -3,18 +3,14 @@
     {
       "asOf": "2026-12-17",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 금감원 DART, 미국 SEC. 코스피 5,039.69 (2026-12-16); S&P 500 6,974.08 (2026-12-16); 원·달러 1,340.89 (2026-12-16); VIX 23.77 (2026-12-16). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 12건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,039.69 (2026-12-16); S&P 500 6,974.08 (2026-12-16); 원·달러 1,340.89 (2026-12-16); VIX 23.77 (2026-12-16). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
           "date": "2026-12-16",
           "value": 5039.6899,
-          "previous": 5131.2402,
+          "previous": 5010.04,
           "points": [
-            {
-              "date": "2026-10-14",
-              "value": 6008.8101
-            },
             {
               "date": "2026-10-15",
               "value": 5554.2202
@@ -186,6 +182,10 @@
             {
               "date": "2026-12-14",
               "value": 5131.2402
+            },
+            {
+              "date": "2026-12-15",
+              "value": 5010.04
             },
             {
               "date": "2026-12-16",
@@ -778,26 +778,34 @@
         {
           "region": "한국",
           "date": "2026-12-17",
-          "source": "전남일보|진일보",
-          "title": "코스피, 美 반도체 훈풍에 반등 이어갈까…SK하이닉스 ADR 9% 급등",
+          "source": "산경투데이",
+          "title": "코스피, 반도체·보험주 강세에 장중 2%대 상승…5,100선 유지",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rVEpLSS1mUkUyZmt1VU9XMG5wWldfSFJpT3c4R0MyMl8xMGJURHpRUm1tazZPeDlOYy1ZeENPMkNIU3p6ZTZ4N0JUcnZJZTRFcUJxeXJxRl9RU181bDVmQW51bVFvNC1wVU0xQW12QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RblQxMmw3SWpvbGFnTC1LY2tId2FTNzZmTWd1SUxybG40RWF5MGFwWkhnTFNER1Vqa1M1STZveklYWjFTMTVkenlMekZsMW1PMUV0dmpYSU92MkVrTEtSazRuWmxSYU5GUXlJdVE0UTnSAXRBVV95cUxQczRTSTNjNkZUcDhmaGFRcVk2Y2tFSjAyWVVDdV83Y0VMN28tQnFnXzluUjhBQWh3WllkSTVkTWF5elFTUnNvckpjbUt6UFBIdVNDVDBQVTNQa3cwUi05MmVKc3NYcDBiRlA3U01yM3VDcTlQNg?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-17",
-          "source": "대한경제",
-          "title": "美 반도체 훈풍에 장초반 코스피 2%↑",
+          "source": "연합뉴스",
+          "title": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BcXRBNHBDa2wxdTFBMXpvTHlBZjVhLW5sTWRLY2EzU0VBVDBPSlkwVVVXM0RFekpyMEVJb281bi1kUjNEOWJKd3YzRDlBYjN6U0xQaFRnOGREa0xKb1hoQ18xNk9HV2hBNjhoQWNXT3pyNXFJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQjZHRzRmZ0xhdmNscXpMR210a1BmWDIwUllwZUJ5cXcwX3R0b3pTaktBaDBVUm5aVmtzTEt3bTBiakRjS1Iza0p5OWJ2SHkyTEZza2tHcHVaYlnSAWBBVV95cUxNNThMNUtVeGNQZlJLakU1SkdnVTA5RFB5eEFMVkJ2TEFUYjl5ZmNwT1BVdWtaR3QxbElwZE9xWGcySkgxN2cwWm5TaVpEaGg0a05sc3Z0RXF1X0kwdmJBNlA?oc=5"
         },
         {
           "region": "한국",
           "date": "2026-12-17",
-          "source": "오피니언뉴스",
-          "title": "코스피, 3% 오른 5192 개장...美 반도체 강세에 '삼전닉스' ↑",
+          "source": "조선일보",
+          "title": "[속보] 코스피, 미국 반도체 순풍에 3% 급등 출발",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jWGtqRE94Q2hVWnU4d2VMYmtUY0xVY2p0UkNkX21FZTNsQUpTNFcyV0R5V0ZBNzFyVm42N0hlcGdaOHFXR3ItYmFYM1QzQ0V3bnlhNTVSOEV2RlVGM196VFdvS2l4U2NLMk9ZV2VDWlh0QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjZvVnAwc1hhUGg2S3FOc0I2TWRKU3BoOFdpdkcxbWhieXVFbk9XMjhOSlFfMTlfdVZwYUY0RnAzdTZlTllkOUNXMy1iU0w2VmNGVkdIWUM4VTdpQ25VQjZUMDNydUljaXJRTzlpMUFqTVNfb0ZRZjVsRWplN2tPWQ?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-17",
+          "source": "YTN",
+          "title": "반도체주 강세 뉴욕 증시 상승 마감...한국 증시는?",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTFFiYXhQLVZVbWs0ckF6R2ZYTmlINGQybThEaVREQl9ZVE9fdjdxN2haTWhsNDl3Q1dWTzhlX0xCeWp3VDJqbHgzeHFRMmNBNG5ZbmVKQm15THB5UUM0T3J6WnZlbWtqYWRyWUhsNEN6cHhhUmc?oc=5"
         },
         {
           "region": "미국",
@@ -810,10 +818,10 @@
         {
           "region": "미국",
           "date": "2026-12-17",
-          "source": "연합인포맥스",
-          "title": "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감",
+          "source": "연합뉴스",
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0emJCbHkyQi1VVVAtX3l0NmVWWkdoY1ZmV05fUTZKTWlqZXdZNmJHajZGbjV0V3dsSGwxV1NkQTVPeFhjckhEc3RBMXY1X05aZDFleDc3dUZmYmVpMV83UDJjNmtvWEpkSzBSTGhDYUc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fQzVFMEFxV2pzZzFXRlpEY3NuVDhBX29XQk5FdG4zVnE1QUYzc1VKVmxEMnNpVXVBVjZJSmF3cnJxMHM5MTd4Sm0wcDFYZ3llelBSYzJZS3pSOWfSAWBBVV95cUxNQkhUNTFxY1RPaTkyYVFsSy1VZmhBT3JNQ2s3RG5mVU9ab0V4ekpNYnF6VERNMkliZ3p1N1hiV3JPMFBfcmU5X2ZsU2V2TUo1ZmRuNkdraThuaEpvb2lSVzI?oc=5"
         },
         {
           "region": "미국",
@@ -822,14 +830,6 @@
           "title": "반도체주 강세에 뉴욕증시 반등…나스닥 1.48% 상승 마감 By EBN",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kdi15MnR5Y3hMaHJrQ0xqWUJTZ2RRNWVlOTFFX0l6MERtdFZtTGxEV09BcjJLYkZXSWVLYnNzcjZZRE82UGJUM2REcUZRNFBfeml0Z1Y1Q0J2MVJtVlBxWFRwLUxXMnlSTXk1Z1YwQ00?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-17",
-          "source": "IDNFinancials",
-          "title": "다우존스, 5거래일 연속 하락 마감…나스닥 1.48% 급등",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVjNIX2Vkd3FadUR6V055WmNZNTU1ck42bDZCbHFzT01PT1A0bno3RDU3WHg5Q1RxbzJYdWFXSUxILWNUWklldkJ1bHR3b19VT0ExZnZaY3VQZ1A0UzM0aG1uMGtDRXIyRFFSQ09QeWVmSFh4SGlfenJSRFRNRVpBdGlFR3d6SWhwMDk3aWJuLWpsbDF3ZFlzcDFOcHQzdWo4ZzhDaFdKNl81VVVTNmFtZE5FN0NkVlFZbDREb2c3VWxkRGk2aThGdTluNnpSU296ZlhXMnROdlhENDkyUnpxaTRoTFp5Zi1OWGpZWURNaVlzcG9sMzlrQ0k5M21qQmV3TjNPa2lVSFByWk1NUEV3VXgwTHI0eFh6T3dNQ0tGa2p3anNhckUzN2tzYVE4Qnc0ZzY2RU5BUElHUWJiZWc?oc=5"
         },
         {
           "region": "정책",
@@ -846,6 +846,22 @@
           "title": "2026년 11월 수출입물가지수 및 무역지수(잠정)",
           "impact": "자동 분류: 물가·고용 지표는 통화정책 기대와 채권금리의 변수입니다. 발표치와 시장 예상치를 비교할 필요가 있습니다.",
           "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067771&menuNo=200690"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-17",
+          "source": "금감원 DART",
+          "title": "(코스닥)테크윙 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000192"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-17",
+          "source": "금감원 DART",
+          "title": "(코스닥)현대바이오 - 투자판단관련주요경영사항 (거세저항성 전립선암 환자 대상 CPPCA07의 소규모 치료목적 사용승인 신청)",
+          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900202"
         }
       ],
       "watch": [
@@ -865,7 +881,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-17T02:19:09.809935Z"
+      "updatedAt": "2026-12-17T03:33:46.902186Z"
     },
     {
       "asOf": "2026-12-16",
