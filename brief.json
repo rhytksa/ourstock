@@ -769,11 +769,19 @@
       "news": [
         {
           "region": "한국",
+          "date": "2026-12-18",
+          "source": "머니투데이",
+          "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzZHhsZDFFWXV4ZThwZGVrd01vOGpYcmE1eloyeXJQczBPMmktZHRTLUFyWnpqSm5TRWFGdWdGVS1jTzFRNUJYaklGX3d6OXFYb2pCdnc3U1FTTkpEd2tTbG84ZTdxM2th0gFuQVVfeXFMTUR4UXd3MTB2Z1lOWldVQmh5Z3haSW1iNXdhU2pUUS1kSVVrWUM4TjU4cG5SUDc4V3dQd3JlX2UzTnJYYzdBNGFXWjctZWNWdmxMdk9tUk1kNjg0T1lQYkZGTXRaaXEzWWVtOEgwVGc?oc=5"
+        },
+        {
+          "region": "한국",
           "date": "2026-12-17",
-          "source": "연합뉴스TV",
-          "title": "잇단 호재에 반도체주 강세…코스피 5,153 마감",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WZi1JTk9KRG1EOFZxTVpvSmJNejBwTEwteWVkSkt0c2p4YWtCa3hiNWdwZllGSFJkVTFYUTRGTnBUVHAzNW1ReFBHSUJZdldlU0p1S2ZVeS1sLU1vTDYtMlJycnlqNEk?oc=5"
+          "source": "YTN",
+          "title": "코스피, 2.25% 오른 5,153선 마감",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWnUxc05zaThfYXFEbmJJbmhWaVhlNVliZXllcHJRRksycGFSWVBmUXRsU2V1ZV96UlhUVDY1d3lkVzNWUzhMOGtmZlJFZGV2aXNneHlpYkxqLV9vcDBZUEJ5bEYwcHRYOGREcjhqaE5aNjRzMVE?oc=5"
         },
         {
           "region": "한국",
@@ -786,18 +794,10 @@
         {
           "region": "한국",
           "date": "2026-12-17",
-          "source": "연합뉴스",
-          "title": "반도체 호재에 코스피 2%대 상승…삼전닉스도 강세",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iMlNRVjQzUHB4RnVrVDBqTHoybHIyUXdtZ1dMejV4VjBqSkJRYkpTbEl5R25OOUpsdEZmUno3YnFzeXduV0RoZUlPbGVLVWlLWVc1b2lHWUtHNDTSAWBBVV95cUxPVURjaUVmVGhhZUczd2VMOG16ejI0VVF2YXpFQ0pVcWhlX2JFN3IzSGFNSnNEVnpyS3h5YXRKYlVNVExidUdtaTQ5ZFN2OWpFZWp3SVVlLVppWl9xNk91Z3I?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-17",
-          "source": "YTN",
-          "title": "코스피, 2.25% 오른 5,153선 마감",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWnUxc05zaThfYXFEbmJJbmhWaVhlNVliZXllcHJRRksycGFSWVBmUXRsU2V1ZV96UlhUVDY1d3lkVzNWUzhMOGtmZlJFZGV2aXNneHlpYkxqLV9vcDBZUEJ5bEYwcHRYOGREcjhqaE5aNjRzMVE?oc=5"
+          "source": "연합인포맥스",
+          "title": "[외환-마감] 코스피 회복에 네고까지…1,340원대로 하락",
+          "impact": "자동 분류: 환율 변동은 외국인 수급과 수출기업 실적에 영향을 줄 수 있습니다. 실제 환율과 업종별 움직임을 비교할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZR1U5bVB1REhqX1VKWGgzQXRpTmVxVHdnQVl0bVNXVGM2eWNCRWJLUUxuWWVFYWNGUHRCMDVtbGpyQktGYm9qUzB3TEVvVGczMWJ6ckROT3p5aDZGTVh0Nzh4aXo3TkROU3UxSDdXdDM?oc=5"
         },
         {
           "region": "미국",
@@ -810,26 +810,26 @@
         {
           "region": "미국",
           "date": "2026-12-18",
+          "source": "제민일보",
+          "title": "엔비디아, 장중 8.5% 폭등…AI 반도체 반등에 나스닥 2.9% 상승",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBramZmQ0l4LTl3T3JPSklZWms0QVhaU3Zfa09DVDJseXpXa01Yc0dvMlk1UXB3Z0JrRkVfc1BjamNVZzV2Nk50dTg1QkJ5emtUSExTYXkzckNYNExHczNQTjAxQlZQelU?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-18",
+          "source": "한국경제",
+          "title": "트럼프의 엔비디아 구출작전…마이크론 실적 앞두고 월가 긴장[박신영의 개장전 요것만]",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kTnpud2FZTXhDNFF6YjdZeENqX3ZOTGdSY1VKN1VhTmNpMHV5anM3cFFTekZiaEVxNmJPUno5WnpWdG1jWjQ0T3lITFE5UXlnVlpxVWVOMkY0Zw?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-18",
           "source": "더페어",
           "title": "돌아온 반도체 랠리…엔비디아 7%·나스닥 2% 상승",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQmJpU3YySWROeVVxYVREdHh0VVlXazVuaGFWazdPOVBhS1puXy1PN0o1cmpLX1BIMkN1b3plbnhlamRyRjY5MjJicTQ2LVVGNVZXUzNnU2VlcVQyTXQ0U1dENU0tVkFNMDBzNlUzSHPSAXRBVV95cUxORlFhOG1RMWtnYi16ZTFtOTZ2aFpXaVBYQXk5N3NlQ3M4LUlPZDk0Y1k0dk15WkpWTXVqWWpEMVd1dFpoZmZEUzVaYTFDLVhRYXBzUGVWNjdDcGdZYURvRlg4T2U5Q3pHMzdHeS1RVXZnOFRpMg?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-17",
-          "source": "YTN",
-          "title": "반도체주 강세 뉴욕 증시 상승 마감...한국 증시는?",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTFFiYXhQLVZVbWs0ckF6R2ZYTmlINGQybThEaVREQl9ZVE9fdjdxN2haTWhsNDl3Q1dWTzhlX0xCeWp3VDJqbHgzeHFRMmNBNG5ZbmVKQm15THB5UUM0T3J6WnZlbWtqYWRyWUhsNEN6cHhhUmc?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-17",
-          "source": "한양경제",
-          "title": "[뉴욕 증시] 美 반도체주 강세에 3대 지수 상승 마감…필리 6% ↑",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PaUx5aWNTcWpUaEZQeUxFWC1MeDAxY0FxS09Vb2JaTU5ma2o4UmtpWGtQQmljdHVuU0llWGVPd1pLbm9lclZQY2gwZXliWWJoczZNQ3lEWUtWek9ZRExEa2dRSWJzQzE3cFV3NXI0c3Budw?oc=5"
         },
         {
           "region": "정책",
@@ -865,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-17T15:59:44.162055Z"
+      "updatedAt": "2026-12-17T16:57:15.675699Z"
     },
     {
       "asOf": "2026-12-17",
