@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-22",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "뉴스·공시 11건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,290.34 (2026-12-21); S&P 500 7,349.16 (2026-12-21); 원·달러 1,342.40 (2026-12-21); VIX 17.00 (2026-12-21). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 9건 수집. 일부 출처 접속 실패: 금융위원회, 금감원 DART, 미국 SEC. 코스피 5,290.34 (2026-12-21); S&P 500 7,349.16 (2026-12-21); 원·달러 1,342.40 (2026-12-21); VIX 17.00 (2026-12-21). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -768,6 +768,30 @@
       ],
       "news": [
         {
+          "region": "공시",
+          "date": "2026-12-22",
+          "source": "금감원 DART",
+          "title": "(유가)교보증권 - 투자설명서(일괄신고)",
+          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000158"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-22",
+          "source": "금감원 DART",
+          "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
+          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800207"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-22",
+          "source": "연합뉴스",
+          "title": "코스피, 美반도체 수출통제법 통과에 개장초 1%대 약세(종합)",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZ0dYVGwzOTZwVDhxRGFmR0dMb0hnVjZfOHFlcWM2ZjRZdk9vZ0FxS0F3cnRvd3ZYMGp4Wmd5RDMtMjBlQkFOWmtIRm9nNXIwajQ1Q0gyRTlJX2_SAWBBVV95cUxObFhMUE5PUDZBT0FULUVjdDFxaUNTUUx3RTlhRS1NUFgxdENaYWxQdWJnT20xY1F6SGN6ZkNuQ2ZkaUdZTE5fTlhVTXNiT1dxeHJNN0tMT1QxdnhGa0MydXY?oc=5"
+        },
+        {
           "region": "한국",
           "date": "2026-12-22",
           "source": "MBC 뉴스",
@@ -786,18 +810,10 @@
         {
           "region": "한국",
           "date": "2026-12-22",
-          "source": "한국경제",
-          "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
+          "source": "프레스뉴스",
+          "title": "코스피, 외국인 매도에 1.4% 하락… 삼성전자·SK하이닉스 약세",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GNkdaNHhnRl9VTW1NRWJqNkI1c3lITjFSaGptZTVITnU0cDIxbTBadVU5T3c5ZExubG1ETTBwbVh3TGJKTklWa1hTRlQ5UmljTVFKU09sZGpfQQ?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-22",
-          "source": "브릿지경제",
-          "title": "[장중시황] 코스피, 외국인·기관 동반 매도에 5210선 후퇴…반도체주 약세",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbkk5M1pNZDlrcEEtbTYzeXVpMWh5ajVoTm9mZ2ZzMXFJaDVXVkQ1Q1lta3hDVUNiYzdlbmVNcHo0WUJPZmg4QXJRU1M5Smx6V0k4MkEtOHZ4Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVN1ZQMTZManhpN0VjX2NjREtCQXRqdmFYaXkxUFZjRG9KX2JMMWdBZFF2YklfdVdELVRXN1BTTEE0YzNTTmkzNEtjdGRkUkZTczVSR1FJeVpXT2VJRzE3eHBvMWJkTUdzb3lqetIBUkFVX3lxTE1EVEh4cUZ5TzFMV1pyNEhwY0h6UlA2VF9UTUJOTDNwUUVTTGJvVlpaY1ZmdXhSeXBtM21JcVRSVTJrZ0xYZUhRZVhyQms1WVFhWVE?oc=5"
         },
         {
           "region": "미국",
@@ -838,22 +854,6 @@
           "title": "2026년 11월 생산자물가지수(잠정)",
           "impact": "자동 분류: 물가·고용 지표는 통화정책 기대와 채권금리의 변수입니다. 발표치와 시장 예상치를 비교할 필요가 있습니다.",
           "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=200690"
-        },
-        {
-          "region": "공시",
-          "date": "2026-12-22",
-          "source": "금감원 DART",
-          "title": "(유가)교보증권 - 투자설명서(일괄신고)",
-          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000158"
-        },
-        {
-          "region": "공시",
-          "date": "2026-12-22",
-          "source": "금감원 DART",
-          "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
-          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800207"
         }
       ],
       "watch": [
@@ -873,7 +873,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-22T03:18:17.667179Z"
+      "updatedAt": "2026-12-22T04:17:13.702215Z"
     },
     {
       "asOf": "2026-12-21",
