@@ -769,6 +769,14 @@
       "news": [
         {
           "region": "한국",
+          "date": "2026-12-24",
+          "source": "라디오코리아",
+          "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
+          "impact": "자동 분류: 환율 변동은 외국인 수급과 수출기업 실적에 영향을 줄 수 있습니다. 실제 환율과 업종별 움직임을 비교할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZDJhUjlhYnpnNW1KTEFtdlc5NjNuV0VvNF9RYk1pZ3F2R0ZWQnhpTGliQmRFVDBNLXpYcVNpXzVBQWo3WTZyYXYyTkZndDlBQl9rUVg4UVlnRHU5UVV3?oc=5"
+        },
+        {
+          "region": "한국",
           "date": "2026-12-23",
           "source": "연합뉴스TV",
           "title": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감",
@@ -782,14 +790,6 @@
           "title": "코스피, 기관 매수에 1% 반등‥5,220선 마감",
           "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaXZ3LTZWNTA0aDRPWW1lTXZyR2pEbjFnSG5XaUNyeWY0Ty1XQVF5VEdYRFZ2YVNIa25xQ0JER3VzZ0tIMEFYV3d1aTJGTlVUazdNZnVJWU5KeVMxSDdYdHQzOGx5N0VTYmxPV1gzSHlpdWRsU1HSAXZBVV95cUxPam04SklkMnBIVThvOVZWemJRRUNQanRhZmx2MFA3N3BPZGp5NmN1cURlYzBiWUpldDlsaTVkd3lvWUR3MHIzazViTGZQSGJSUndJMzhwVHZOMkVxdjRoaTZsMU9vQTMxTk1KU1E5NmFFMEZxd1dR?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-23",
-          "source": "전자신문",
-          "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5"
         },
         {
           "region": "한국",
@@ -865,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-23T16:50:28.176969Z"
+      "updatedAt": "2026-12-23T17:35:35.030322Z"
     },
     {
       "asOf": "2026-12-23",
