@@ -769,6 +769,14 @@
       "news": [
         {
           "region": "한국",
+          "date": "2026-12-26",
+          "source": "동아일보",
+          "title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RY1cza2tjck9UeGFTbEJjX2kxRFBFMG05ZE5HLWQ4NnhMUU80dEhTQXU0WDFQbzEzbTVQbW1fUjFpV2dKUzJqbEpNcEl3aHNQRF84a3JNeUFGRzVyT1p2eXdBOEtzSVpvbHJ5c05yTTVnU3RyMHfSAWZBVV95cUxNWUxjaVMwS3dYMmczdHRFQkQ4enJFODlyUmNhSm9lV0ZQdUxxLS1vVlllb1JwaXR6bWRNazRVYnBLbWtEckZCbHNjUk02UmZjeFJzZGo5ZG5wYjFyR0s0dS01aUFWLVE?oc=5"
+        },
+        {
+          "region": "한국",
           "date": "2026-12-25",
           "source": "매일경제 마켓",
           "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
@@ -790,14 +798,6 @@
           "title": "코스피 3100조원 사라졌다…올해 주가 오른 종목은 10개 중 3개뿐",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rcVIwb2V3RXlKOEZyZ1hVLXJINlUwUUNDZ3NfWGZnWkYzaDVTQzM4elpHSm1FNnFsRUR5QmpyZno4anh3WWVGa1RJVnYxWDN6YTlOWk1qM1VTYjlvemt5NTFsdUpsb252dzluenhn?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-25",
-          "source": "CEO Economy",
-          "title": "[증시 마감] 코스피 0.44% 올라 5,246.43 마감… 현대모비스·현대차 강세",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45LUhyZ3ZtYnluaTBRQU9sMmp5alkxdHhPV25aeS1ueVpRNzNuMVAxSDlZQUYzZXR5SExqeHIxVlUtbk1nNVRmTXE0c3pLXzlMQjQ5X2x1UUVUZVFpd2tNSmhvZw?oc=5"
         },
         {
           "region": "미국",
@@ -857,7 +857,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-25T16:47:54.813893Z"
+      "updatedAt": "2026-12-25T17:24:25.193270Z"
     },
     {
       "asOf": "2026-12-25",
