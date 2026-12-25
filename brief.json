@@ -1,6 +1,865 @@
 {
   "briefs": [
     {
+      "asOf": "2026-12-26",
+      "title": "한·미 주요 시장 지표 자동 집계",
+      "summary": "뉴스·공시 9건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "metrics": [
+        {
+          "key": "kospi",
+          "date": "2026-12-24",
+          "value": 5246.4302,
+          "previous": 5223.4399,
+          "points": [
+            {
+              "date": "2026-10-23",
+              "value": 5550.2998
+            },
+            {
+              "date": "2026-10-26",
+              "value": 5469.4702
+            },
+            {
+              "date": "2026-10-27",
+              "value": 5638.3398
+            },
+            {
+              "date": "2026-10-28",
+              "value": 6012.4399
+            },
+            {
+              "date": "2026-10-29",
+              "value": 5937.6602
+            },
+            {
+              "date": "2026-10-30",
+              "value": 5730.7402
+            },
+            {
+              "date": "2026-11-02",
+              "value": 5859.0801
+            },
+            {
+              "date": "2026-11-03",
+              "value": 5648.79
+            },
+            {
+              "date": "2026-11-04",
+              "value": 5683.7998
+            },
+            {
+              "date": "2026-11-05",
+              "value": 5383.7998
+            },
+            {
+              "date": "2026-11-06",
+              "value": 5059.6899
+            },
+            {
+              "date": "2026-11-09",
+              "value": 5018.8501
+            },
+            {
+              "date": "2026-11-10",
+              "value": 5239.1299
+            },
+            {
+              "date": "2026-11-11",
+              "value": 5375.3599
+            },
+            {
+              "date": "2026-11-12",
+              "value": 5342.73
+            },
+            {
+              "date": "2026-11-13",
+              "value": 5290.5298
+            },
+            {
+              "date": "2026-11-16",
+              "value": 5100.5
+            },
+            {
+              "date": "2026-11-17",
+              "value": 4968.48
+            },
+            {
+              "date": "2026-11-18",
+              "value": 5067.4399
+            },
+            {
+              "date": "2026-11-19",
+              "value": 5137.8901
+            },
+            {
+              "date": "2026-11-20",
+              "value": 4869.96
+            },
+            {
+              "date": "2026-11-23",
+              "value": 4708.54
+            },
+            {
+              "date": "2026-11-24",
+              "value": 5006.0298
+            },
+            {
+              "date": "2026-11-25",
+              "value": 4697.5098
+            },
+            {
+              "date": "2026-11-26",
+              "value": 4711.21
+            },
+            {
+              "date": "2026-11-27",
+              "value": 4915.6802
+            },
+            {
+              "date": "2026-11-30",
+              "value": 5221.1699
+            },
+            {
+              "date": "2026-12-01",
+              "value": 5284.5801
+            },
+            {
+              "date": "2026-12-02",
+              "value": 5348.8599
+            },
+            {
+              "date": "2026-12-03",
+              "value": 5518.27
+            },
+            {
+              "date": "2026-12-04",
+              "value": 5241.5498
+            },
+            {
+              "date": "2026-12-07",
+              "value": 5223.9399
+            },
+            {
+              "date": "2026-12-08",
+              "value": 5328.4102
+            },
+            {
+              "date": "2026-12-09",
+              "value": 5260.8799
+            },
+            {
+              "date": "2026-12-10",
+              "value": 5351.0898
+            },
+            {
+              "date": "2026-12-11",
+              "value": 5064.3198
+            },
+            {
+              "date": "2026-12-14",
+              "value": 5131.2402
+            },
+            {
+              "date": "2026-12-15",
+              "value": 5010.04
+            },
+            {
+              "date": "2026-12-16",
+              "value": 5039.6899
+            },
+            {
+              "date": "2026-12-17",
+              "value": 5153.6602
+            },
+            {
+              "date": "2026-12-18",
+              "value": 5150.48
+            },
+            {
+              "date": "2026-12-21",
+              "value": 5290.3398
+            },
+            {
+              "date": "2026-12-22",
+              "value": 5173.4102
+            },
+            {
+              "date": "2026-12-23",
+              "value": 5223.4399
+            },
+            {
+              "date": "2026-12-24",
+              "value": 5246.4302
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/%5EKS11/history/"
+        },
+        {
+          "key": "sp500",
+          "date": "2026-12-24",
+          "value": 7430.9302,
+          "previous": 7378.4399,
+          "points": [
+            {
+              "date": "2026-10-22",
+              "value": 7663.4302
+            },
+            {
+              "date": "2026-10-23",
+              "value": 7623.6802
+            },
+            {
+              "date": "2026-10-26",
+              "value": 7676.77
+            },
+            {
+              "date": "2026-10-27",
+              "value": 7722.6001
+            },
+            {
+              "date": "2026-10-28",
+              "value": 7743.98
+            },
+            {
+              "date": "2026-10-29",
+              "value": 7720.3901
+            },
+            {
+              "date": "2026-10-30",
+              "value": 7580.0698
+            },
+            {
+              "date": "2026-11-02",
+              "value": 7541.3999
+            },
+            {
+              "date": "2026-11-03",
+              "value": 7568.9199
+            },
+            {
+              "date": "2026-11-04",
+              "value": 7688.6201
+            },
+            {
+              "date": "2026-11-05",
+              "value": 7353.73
+            },
+            {
+              "date": "2026-11-06",
+              "value": 7376.8599
+            },
+            {
+              "date": "2026-11-09",
+              "value": 7549.9399
+            },
+            {
+              "date": "2026-11-10",
+              "value": 7520.9302
+            },
+            {
+              "date": "2026-11-11",
+              "value": 7619.3799
+            },
+            {
+              "date": "2026-11-12",
+              "value": 7592.3999
+            },
+            {
+              "date": "2026-11-13",
+              "value": 7561.6699
+            },
+            {
+              "date": "2026-11-16",
+              "value": 7416.5898
+            },
+            {
+              "date": "2026-11-17",
+              "value": 7340.5298
+            },
+            {
+              "date": "2026-11-18",
+              "value": 7323.6299
+            },
+            {
+              "date": "2026-11-19",
+              "value": 7175.8301
+            },
+            {
+              "date": "2026-11-20",
+              "value": 6910.3901
+            },
+            {
+              "date": "2026-11-23",
+              "value": 7237.1699
+            },
+            {
+              "date": "2026-11-24",
+              "value": 7201.0898
+            },
+            {
+              "date": "2026-11-25",
+              "value": 7182.7798
+            },
+            {
+              "date": "2026-11-27",
+              "value": 7297.4902
+            },
+            {
+              "date": "2026-11-30",
+              "value": 7344.73
+            },
+            {
+              "date": "2026-12-01",
+              "value": 7404.2002
+            },
+            {
+              "date": "2026-12-02",
+              "value": 7401.2598
+            },
+            {
+              "date": "2026-12-03",
+              "value": 7405.98
+            },
+            {
+              "date": "2026-12-04",
+              "value": 7297.0698
+            },
+            {
+              "date": "2026-12-07",
+              "value": 7222.54
+            },
+            {
+              "date": "2026-12-08",
+              "value": 7257.0801
+            },
+            {
+              "date": "2026-12-09",
+              "value": 7258.0698
+            },
+            {
+              "date": "2026-12-10",
+              "value": 7046.5698
+            },
+            {
+              "date": "2026-12-11",
+              "value": 7066.1699
+            },
+            {
+              "date": "2026-12-14",
+              "value": 6984.5801
+            },
+            {
+              "date": "2026-12-15",
+              "value": 6893.46
+            },
+            {
+              "date": "2026-12-16",
+              "value": 6974.0801
+            },
+            {
+              "date": "2026-12-17",
+              "value": 7196.6001
+            },
+            {
+              "date": "2026-12-18",
+              "value": 7301.3301
+            },
+            {
+              "date": "2026-12-21",
+              "value": 7349.1602
+            },
+            {
+              "date": "2026-12-22",
+              "value": 7318.0698
+            },
+            {
+              "date": "2026-12-23",
+              "value": 7378.4399
+            },
+            {
+              "date": "2026-12-24",
+              "value": 7430.9302
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "key": "usdkrw",
+          "date": "2026-12-24",
+          "value": 1336.25,
+          "previous": 1336.33,
+          "points": [
+            {
+              "date": "2026-10-23",
+              "value": 1325.99
+            },
+            {
+              "date": "2026-10-26",
+              "value": 1321.76
+            },
+            {
+              "date": "2026-10-27",
+              "value": 1324.77
+            },
+            {
+              "date": "2026-10-28",
+              "value": 1326.8101
+            },
+            {
+              "date": "2026-10-29",
+              "value": 1340.34
+            },
+            {
+              "date": "2026-10-30",
+              "value": 1337.98
+            },
+            {
+              "date": "2026-11-02",
+              "value": 1325.52
+            },
+            {
+              "date": "2026-11-03",
+              "value": 1344.8101
+            },
+            {
+              "date": "2026-11-04",
+              "value": 1342.9
+            },
+            {
+              "date": "2026-11-05",
+              "value": 1340.0699
+            },
+            {
+              "date": "2026-11-06",
+              "value": 1356.34
+            },
+            {
+              "date": "2026-11-09",
+              "value": 1362.7
+            },
+            {
+              "date": "2026-11-10",
+              "value": 1343.84
+            },
+            {
+              "date": "2026-11-11",
+              "value": 1341.91
+            },
+            {
+              "date": "2026-11-12",
+              "value": 1336.26
+            },
+            {
+              "date": "2026-11-13",
+              "value": 1333.78
+            },
+            {
+              "date": "2026-11-16",
+              "value": 1333.25
+            },
+            {
+              "date": "2026-11-17",
+              "value": 1335.67
+            },
+            {
+              "date": "2026-11-18",
+              "value": 1333.01
+            },
+            {
+              "date": "2026-11-19",
+              "value": 1330.4
+            },
+            {
+              "date": "2026-11-20",
+              "value": 1334.79
+            },
+            {
+              "date": "2026-11-23",
+              "value": 1344.3101
+            },
+            {
+              "date": "2026-11-24",
+              "value": 1341.02
+            },
+            {
+              "date": "2026-11-25",
+              "value": 1342.65
+            },
+            {
+              "date": "2026-11-26",
+              "value": 1342.97
+            },
+            {
+              "date": "2026-11-27",
+              "value": 1343.53
+            },
+            {
+              "date": "2026-11-30",
+              "value": 1331.47
+            },
+            {
+              "date": "2026-12-01",
+              "value": 1323.98
+            },
+            {
+              "date": "2026-12-02",
+              "value": 1327.48
+            },
+            {
+              "date": "2026-12-03",
+              "value": 1325.58
+            },
+            {
+              "date": "2026-12-04",
+              "value": 1316.39
+            },
+            {
+              "date": "2026-12-07",
+              "value": 1315.91
+            },
+            {
+              "date": "2026-12-08",
+              "value": 1311.71
+            },
+            {
+              "date": "2026-12-09",
+              "value": 1317.26
+            },
+            {
+              "date": "2026-12-10",
+              "value": 1317.1
+            },
+            {
+              "date": "2026-12-11",
+              "value": 1325.91
+            },
+            {
+              "date": "2026-12-14",
+              "value": 1323.3199
+            },
+            {
+              "date": "2026-12-15",
+              "value": 1323.24
+            },
+            {
+              "date": "2026-12-16",
+              "value": 1340.89
+            },
+            {
+              "date": "2026-12-17",
+              "value": 1353.2
+            },
+            {
+              "date": "2026-12-18",
+              "value": 1338.8
+            },
+            {
+              "date": "2026-12-21",
+              "value": 1342.4
+            },
+            {
+              "date": "2026-12-22",
+              "value": 1331.51
+            },
+            {
+              "date": "2026-12-23",
+              "value": 1336.33
+            },
+            {
+              "date": "2026-12-24",
+              "value": 1336.25
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/KRW%3DX/history/"
+        },
+        {
+          "key": "vix",
+          "date": "2026-12-24",
+          "value": 14.82,
+          "previous": 15.68,
+          "points": [
+            {
+              "date": "2026-10-23",
+              "value": 19.45
+            },
+            {
+              "date": "2026-10-26",
+              "value": 18.39
+            },
+            {
+              "date": "2026-10-27",
+              "value": 17.52
+            },
+            {
+              "date": "2026-10-28",
+              "value": 16.91
+            },
+            {
+              "date": "2026-10-29",
+              "value": 17.2
+            },
+            {
+              "date": "2026-10-30",
+              "value": 19.42
+            },
+            {
+              "date": "2026-11-02",
+              "value": 21.15
+            },
+            {
+              "date": "2026-11-03",
+              "value": 20.83
+            },
+            {
+              "date": "2026-11-04",
+              "value": 16.61
+            },
+            {
+              "date": "2026-11-05",
+              "value": 28.18
+            },
+            {
+              "date": "2026-11-06",
+              "value": 25.64
+            },
+            {
+              "date": "2026-11-09",
+              "value": 19.92
+            },
+            {
+              "date": "2026-11-10",
+              "value": 19.46
+            },
+            {
+              "date": "2026-11-11",
+              "value": 17.49
+            },
+            {
+              "date": "2026-11-12",
+              "value": 18.7
+            },
+            {
+              "date": "2026-11-13",
+              "value": 19.3
+            },
+            {
+              "date": "2026-11-16",
+              "value": 22.91
+            },
+            {
+              "date": "2026-11-17",
+              "value": 25.46
+            },
+            {
+              "date": "2026-11-18",
+              "value": 24.56
+            },
+            {
+              "date": "2026-11-19",
+              "value": 28.44
+            },
+            {
+              "date": "2026-11-20",
+              "value": 35.89
+            },
+            {
+              "date": "2026-11-23",
+              "value": 26.62
+            },
+            {
+              "date": "2026-11-24",
+              "value": 26.36
+            },
+            {
+              "date": "2026-11-25",
+              "value": 28.29
+            },
+            {
+              "date": "2026-11-26",
+              "value": 26.8
+            },
+            {
+              "date": "2026-11-27",
+              "value": 23.81
+            },
+            {
+              "date": "2026-11-30",
+              "value": 21.96
+            },
+            {
+              "date": "2026-12-01",
+              "value": 19.26
+            },
+            {
+              "date": "2026-12-02",
+              "value": 18.38
+            },
+            {
+              "date": "2026-12-03",
+              "value": 18.46
+            },
+            {
+              "date": "2026-12-04",
+              "value": 21.67
+            },
+            {
+              "date": "2026-12-07",
+              "value": 23.26
+            },
+            {
+              "date": "2026-12-08",
+              "value": 21.83
+            },
+            {
+              "date": "2026-12-09",
+              "value": 20.73
+            },
+            {
+              "date": "2026-12-10",
+              "value": 26.23
+            },
+            {
+              "date": "2026-12-11",
+              "value": 23.25
+            },
+            {
+              "date": "2026-12-14",
+              "value": 24.61
+            },
+            {
+              "date": "2026-12-15",
+              "value": 25.4
+            },
+            {
+              "date": "2026-12-16",
+              "value": 23.77
+            },
+            {
+              "date": "2026-12-17",
+              "value": 20.38
+            },
+            {
+              "date": "2026-12-18",
+              "value": 17.39
+            },
+            {
+              "date": "2026-12-21",
+              "value": 17.0
+            },
+            {
+              "date": "2026-12-22",
+              "value": 17.35
+            },
+            {
+              "date": "2026-12-23",
+              "value": 15.68
+            },
+            {
+              "date": "2026-12-24",
+              "value": 14.82
+            }
+          ],
+          "source": "Yahoo Finance (일봉 종가)",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+        }
+      ],
+      "news": [
+        {
+          "region": "한국",
+          "date": "2026-12-25",
+          "source": "매일경제 마켓",
+          "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TWpnbHROQ1ByT205UW5KTVY5N3NJNHdkUGZKNDRDS3FualB0aU1CSUY2eVZxbGZmYXpJdzMyeXFmM29CVHRfbDVIM2wyV0xoWlE?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-25",
+          "source": "조선일보",
+          "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnRReHdWMC04OUtMZTBhZnJjckdtbDYwMHl3QW1ueU9EV0FVU1lISzI2UWNZbjBvUjdRb3dIR3RRbXJGQnVMVmhWZnZuUDYtQU51TjdfZVlzX3ZpOHJrRmZ1bktlTEpBUzVLbXpXX3pQTTFGSkZiQ29SblpkOEdKNDdkOW5XSkdqdlVv?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-25",
+          "source": "데일리25",
+          "title": "코스피 3100조원 사라졌다…올해 주가 오른 종목은 10개 중 3개뿐",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rcVIwb2V3RXlKOEZyZ1hVLXJINlUwUUNDZ3NfWGZnWkYzaDVTQzM4elpHSm1FNnFsRUR5QmpyZno4anh3WWVGa1RJVnYxWDN6YTlOWk1qM1VTYjlvemt5NTFsdUpsb252dzluenhn?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-25",
+          "source": "CEO Economy",
+          "title": "[증시 마감] 코스피 0.44% 올라 5,246.43 마감… 현대모비스·현대차 강세",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45LUhyZ3ZtYnluaTBRQU9sMmp5alkxdHhPV25aeS1ueVpRNzNuMVAxSDlZQUYzZXR5SExqeHIxVlUtbk1nNVRmTXE0c3pLXzlMQjQ5X2x1UUVUZVFpd2tNSmhvZw?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-26",
+          "source": "더페어",
+          "title": "[뉴욕증시 전망] 연말 산타랠리 기대감…연준 의사록·AI 기술주 촉각",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TYWFDWnVzcUlJOG1Nd19RODN6YVYwSFRFSm1MLW9rTHNuMlpnSTJqdjNRWl83SjhxYnNkMFZRNnFmNVNzWmYzaENucXdOY0hJNUUxbE1ITXNFSG9CVHBBYmxzRFlKVS1wXzRMN2JTWTLSAXRBVV95cUxNVmJGQWxJTjRsalIzdE5PLVJGUmpEX2ZISlA2emM5a2NQTTRCVUY2dmNwbTBub1g2UjAxLU05NVBiOC1xNTdTZ2ZDUUd6N1NwS0lWeXBRV1l1U3NURUt0ak4zMzNrR3g4SE5tX21DQ0Z0ZC1Jdg?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-26",
+          "source": "더페어",
+          "title": "2027년 美 증시 전망 극과 극…S&P500 월가 엇갈린 시선",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lOVRYOUJQRmtfN3JlSHlkUWpDU0JNRGtDUi05TXJBT1BjVnRaTmJVbFhwWUhEd2Y5M1d1YkFseHA0OExZNXM0b0JLOHFzb3lTMDZDajd3LWY5cXNTaTJlUGV4aEVLX2JHNXpaNndoRGTSAXRBVV95cUxNMjRQY29PQWRHbTBkYkc5bl8tbWlrdnp6N2FmZlFSREswZ3ZGaC0zRGc1dUJ2WEdmUmpxVnhwMzlxdDVodzNaTDlMcXNjMzR2YzJSSnc5UFpiLVBhbTZQYnhCWWFsY0g5d0g2bTk2OC1qMHdJWA?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-25",
+          "source": "연합뉴스",
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-25",
+          "source": "연합뉴스TV",
+          "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5"
+        },
+        {
+          "region": "정책",
+          "date": "2026-12-23",
+          "source": "한국은행",
+          "title": "「금융안정보고서」(2026년 12월)",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690"
+        }
+      ],
+      "watch": [
+        {
+          "title": "한국은행 경제통계",
+          "detail": "금리·환율 공식 자료 확인",
+          "url": "https://ecos.bok.or.kr/"
+        },
+        {
+          "title": "금융위원회 보도자료",
+          "detail": "시장 관련 정책 원문 확인",
+          "url": "https://www.fsc.go.kr/no010101"
+        },
+        {
+          "title": "한국거래소 정보데이터시스템",
+          "detail": "국내 증시 거래일 및 수급 확인",
+          "url": "https://data.krx.co.kr/"
+        }
+      ],
+      "updatedAt": "2026-12-25T16:47:54.813893Z"
+    },
+    {
       "asOf": "2026-12-25",
       "title": "한·미 주요 시장 지표 자동 집계",
       "summary": "뉴스·공시 9건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
