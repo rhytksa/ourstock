@@ -3,18 +3,14 @@
     {
       "asOf": "2026-12-25",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 9건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,223.44 (2026-12-23); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 9건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
-          "date": "2026-12-23",
-          "value": 5223.4399,
-          "previous": 5173.4102,
+          "date": "2026-12-24",
+          "value": 5246.4302,
+          "previous": 5223.4399,
           "points": [
-            {
-              "date": "2026-10-22",
-              "value": 5533.77
-            },
             {
               "date": "2026-10-23",
               "value": 5550.2998
@@ -190,6 +186,10 @@
             {
               "date": "2026-12-23",
               "value": 5223.4399
+            },
+            {
+              "date": "2026-12-24",
+              "value": 5246.4302
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -810,18 +810,18 @@
         {
           "region": "미국",
           "date": "2026-12-25",
-          "source": "MBC 뉴스",
-          "title": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-25",
           "source": "연합뉴스TV",
           "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-25",
+          "source": "MBC 뉴스",
+          "title": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5"
         },
         {
           "region": "미국",
@@ -857,7 +857,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-25T02:29:38.071356Z"
+      "updatedAt": "2026-12-25T03:23:59.275703Z"
     },
     {
       "asOf": "2026-12-24",
