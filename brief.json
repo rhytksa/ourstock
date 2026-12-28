@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-28",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "뉴스·공시 8건 수집. 일부 출처 접속 실패: 금융위원회, 금감원 DART, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -770,6 +770,14 @@
         {
           "region": "한국",
           "date": "2026-12-28",
+          "source": "전남일보|진일보",
+          "title": "코스피, 미중 갈등·반도체 약세에 5190선 후퇴…코스닥은 상승",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mcVZFTkNMb0JfQmR2VDNoNS01VGlkQm82RjVUZnM5NWZjUVcyQW9yZzZWZDZPcWh4cG9vLVd5NjlTYzZSNEU5SFF1d0R2c2ZScHUxLWxwdlEtZjFUUWplai1adlo3RXBZTUNUamNjQQ?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-28",
           "source": "산경투데이",
           "title": "코스피, 외국인·기관 매도에 1%대 하락…5,200선 이탈",
           "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
@@ -778,26 +786,18 @@
         {
           "region": "한국",
           "date": "2026-12-28",
-          "source": "자본시장뉴스",
-          "title": "[개장시황] 코스피 1%대 약세…美 반도체법 새해 발효",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JRXFCa3U0T25MWUpYRjRibExVT2Vnbmx6cTc4cTdQQXJPSXlyc3czRXZBVGRSZ2x2NThRMk02eEFQSUl4ZnNYZmdTY01lVkdpNTVYYWJkLVVyOUJlaDZzejRySW1RVTVY?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-28",
-          "source": "연합인포맥스",
-          "title": "코스피, 美 대중 반도체 규제 부담에 장 초반 약세",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Q2JhaHAwMXF0WEFZVzhpYU5ScFVkYlZJamZVQ2hhV0Fpa283RmlQT0p6OXRBeWhNbzctLWhfODJWVEhJeVFwdHBUTGxZMDJFWmp2TGdKYlFsS0o0UHhCU3pKT1dBeFZJT3JET1BSRFI?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-28",
           "source": "연합뉴스",
-          "title": "코스피, 1% 안팎 하락세…코스닥은 상승 전환(종합)",
+          "title": "코스피, 장중 1% 안팎 하락세 지속…코스닥은 강세",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KRWRtdEMxQ20xR2gzb3ZYX3U4aW1WQmtyTzFrb0VuLVVlSkFWbjZiSzBhLWs3Uml4alljSWtucTA1ZGFjVlB3ODdoaVBhd20zX1YySkdhMUZNWmvSAWBBVV95cUxNRE9UZkhKWnZ1Qm1ZWmY4a3ZPQXlkb1Rob3BTdTBBZDNBRDY4RFJQR2lYZmU3NmJVV3ptWFVkS2ZESXVXbXdsUUF0UDdOdFhOWGMtRUsxbDJUa25PN3Q2SVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwWUQybV90cTRxQUI5cjg4RVdtZVd5bHBsWEdPcVBoWURvUjBjRUd6ZWdCaXg4WEFBeFVPZktwZ2ZRay1UVXRKamxtMXVYelljblU4SVhrd29xT2fSAWBBVV95cUxPZThSMl85TUpfQjNLTUdkc3RoTEpoRFBueVNfc2pKVVFtbF80UmlZUEpXZmQwWU5ZMlRtNm5xdUQ5dDZZZ2pZRTNZdEk3a0VGdG5lZ0RUaHQ3M3FiZnB2THg?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-28",
+          "source": "YTN",
+          "title": "반도체 규제·수급 경계...코스피·코스닥 약세 출발",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41TWZ6ckFIZXBzbExmd0N5c0thVnFLdUV6a3BaMVJpTjdWaVlqQ08zZHljMmlpT3lyc1VUNDJST3VVc2pUNG9WaTVRMUJfYVhsaWJSUHZ1eXg5cDZKN21JWnJveUhhOVd5TURGdUIyaw?oc=5"
         },
         {
           "region": "미국",
@@ -830,6 +830,22 @@
           "title": "[뉴욕증시 주간전망(28~31일)] 연준 금리·AI칩 법안 주목",
           "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZWW5XUEJWRlpXWU9mMWlxZ080ZnpWMUM5NjJVd3otYjNfVWxnX3hvNEx0cFVNVWpwNk5OYWxMYVdnel82LTJjWWk3TVBWVmdlT0N4THkwb2ZtaWlfT0JDeklpWklyM1dILUhfU2xWckg4Rjk2QWc?oc=5"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-28",
+          "source": "금감원 DART",
+          "title": "(코스닥)풍강 - 자기주식처분결과보고서",
+          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000174"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-28",
+          "source": "금감원 DART",
+          "title": "(유가)DL - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800190"
         }
       ],
       "watch": [
@@ -849,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-28T02:05:30.555183Z"
+      "updatedAt": "2026-12-28T03:20:46.616755Z"
     },
     {
       "asOf": "2026-12-26",
