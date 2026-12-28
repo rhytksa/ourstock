@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-29",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 5건 수집. 일부 출처 접속 실패: 미국 증시, 금융위원회, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,430.93 (2026-12-24); 원·달러 1,336.25 (2026-12-24); VIX 14.82 (2026-12-24). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,246.43 (2026-12-24); S&P 500 7,418.97 (2026-12-28); 원·달러 1,336.25 (2026-12-24); VIX 15.53 (2026-12-28). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -197,14 +197,10 @@
         },
         {
           "key": "sp500",
-          "date": "2026-12-24",
-          "value": 7430.9302,
-          "previous": 7378.4399,
+          "date": "2026-12-28",
+          "value": 7418.9702,
+          "previous": 7430.9302,
           "points": [
-            {
-              "date": "2026-10-22",
-              "value": 7663.4302
-            },
             {
               "date": "2026-10-23",
               "value": 7623.6802
@@ -380,6 +376,10 @@
             {
               "date": "2026-12-24",
               "value": 7430.9302
+            },
+            {
+              "date": "2026-12-28",
+              "value": 7418.9702
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -577,14 +577,10 @@
         },
         {
           "key": "vix",
-          "date": "2026-12-24",
-          "value": 14.82,
-          "previous": 15.68,
+          "date": "2026-12-28",
+          "value": 15.53,
+          "previous": 14.82,
           "points": [
-            {
-              "date": "2026-10-23",
-              "value": 19.45
-            },
             {
               "date": "2026-10-26",
               "value": 18.39
@@ -760,6 +756,10 @@
             {
               "date": "2026-12-24",
               "value": 14.82
+            },
+            {
+              "date": "2026-12-28",
+              "value": 15.53
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -800,6 +800,46 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42bzU5MmxUcHl5aml5U2RmaVUzWUF3WVBmMlBxakVpTnNJUnNlakRXZjg1Qk5PTmhYQjNpb19xbnBGelFrWjNDWjdyZWZKREVvamFHbFNtREwxdmI4QTljbmpVZFhLZVZHTEloMFBfVHdHeUZHQ1HSAXZBVV95cUxQMWJvRXZQN0lncmtGT1JGdkFyMUh6cGd6MTk2aW9rdzV5ZFVUWGhUZU1UQ1F1eUR5QkNPUnZPZ3dhN2ZGRmd3ZmREVk9EUlZ6VTFVOXNLMnY0d2djdWcxWm9maHZsZVpERVZKWHRSc3FNWnhvZmNR?oc=5"
         },
         {
+          "region": "미국",
+          "date": "2026-12-29",
+          "source": "CBC뉴스",
+          "title": "[속보]뉴욕증시, 테슬라 3%대 하락…마이크론·엔비디아·앤트로픽도 약세, 쿠바공습 영향",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeUJZMEpGYlR1b2pGM1dvTEFNbFdqQllPeTJiSmpYdnpWNm02YXRYOUFjeG5hYVFvV2F6VGxIdVlUTmhyMmRnMG9ZN21SSjk1aktWZjAzVjlnYW9oYlFzZ3MxUGZWLXdJ?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-29",
+          "source": "블록미디어",
+          "title": "미국, 쿠바 공습에 뉴욕증시 하락…크루즈주 5%↓",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XR0JHc1NCbGdiemh2QTcyUDh3ZDM0ZTNyS1U4OWVOLUdPdlZoOVl1cXdJSFZ5Y2JuSkxOOGxIbVVkOXo4WlFqYUF6NDB2NDUtdnFzWGVHRWQ?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-29",
+          "source": "경북매일",
+          "title": "뉴욕증시, 미 쿠바 공습·반도체 규제에 하락 출발",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9icEZtOEJXMUsxTS1mZExEYXlqcU1fdkxScVdFRzZuMUw2Z21CQkdwNmhFNEFtdHZUXzVYWDVMWGFoLWtUcUg3V2xHZ0M0RWtCUjItMVB2bDBSZw?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-29",
+          "source": "더페어",
+          "title": "[뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 2.7% 내려 17만8,700원",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbU9NdWd4M2RQcEp0Q0JvZFFBanZvbU9wRmcxLTBTX3hDbkZDVDY3LW96MU5lb0FlbDNJVkNHWWk4M2h4akx1SXRJX0VnaUQ5MlAyVEpoRVJ3VThablFjTnFrVjdsWlNVdzVNZmVFOE3SAXRBVV95cUxNLUI2UHpHVGoyeXU5TVdXUThtamlHd1JnMHAzeWo1bzJTZmV6SGZWNlRVdDhMRWd3WmVWWVFESkl2TDBDZHpsSjlvdTN3YXRMR0tvc3A1VXRVOWhOcktULWthRVoxXzNBSTRBN09CU29tSUZORw?oc=5"
+        },
+        {
+          "region": "정책",
+          "date": "2026-12-29",
+          "source": "한국은행",
+          "title": "2026년 12월 기업경기조사 결과 및 경제심리지수(ESI)",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068254&menuNo=200690"
+        },
+        {
           "region": "정책",
           "date": "2026-12-28",
           "source": "한국은행",
@@ -825,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-28T20:16:16.908503Z"
+      "updatedAt": "2026-12-28T21:10:13.288894Z"
     },
     {
       "asOf": "2026-12-28",
