@@ -779,9 +779,17 @@
           "region": "한국",
           "date": "2026-12-29",
           "source": "한국경제",
-          "title": "[오전시황]개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
+          "title": "[오전시황] 개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tbnV3b1kwcTBndzR4UFhIRFVVMEJMSnBxY3lpUF92MFphX0FtbDhvU1R1dUxST0czdVVGNk9qZ2ltdEIzQ1NCTDhsaE92SFdPNUpQdWU2Z1FHdw?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-29",
+          "source": "YTN",
+          "title": "코스피 상승 출발...쿠바 공습·반도체 악재에도 반등",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQmlPTXk5Vmc5UHBkY3N0WWpQanBLY1FENTBSWU8wY0NvT1E2bkxpd2JLUVZwYXI3Z0Z2b1B2bjByRlVJbGZnalpET082ZnRXeWYtSUY0Ym5IMkY3U2dWX0lDNXR6WTg4YUpvR1Vpa25SU3pxdHc?oc=5"
         },
         {
           "region": "한국",
@@ -790,14 +798,6 @@
           "title": "[AI MY 증시전망] 코스피, 반도체 부담에 눈치 보기…코스닥은 업종별 차별화",
           "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwUmFqSF9KUGZsZUdkVVlteTJfMk9jMUlaelNSR2dsNHNTbVlFc2VwY3dhU2NfYnJ2VDFFeFR3dTRZWXp5d0pJMUFweXlHSVBOaW05QW1mVkdiNV9W?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-29",
-          "source": "서울파이낸스",
-          "title": "코스피, 반도체 강세에 배당락에도 1%대 상승 출발···5200선 회복",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xVlNacTFMVVN3djUyWDdvbzBEblotMk4zM0hzZk1wWExwc0Zac2xzQW41alpGcTV2VXpqRFFVdWNob0xYdTZvVi1uRHdqNGdmbS16a2Z6UTVpRlF3QkFwd2pmejNfdWtQQWc?oc=5"
         },
         {
           "region": "미국",
@@ -851,17 +851,17 @@
           "region": "공시",
           "date": "2026-12-29",
           "source": "금감원 DART",
-          "title": "(유가)유안타증권 - 투자설명서(일괄신고)",
+          "title": "(유가)NH투자증권 - 투자설명서(일괄신고)",
           "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000227"
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000300"
         },
         {
           "region": "공시",
           "date": "2026-12-29",
           "source": "금감원 DART",
-          "title": "(유가)CJ씨푸드 - 단일판매ㆍ공급계약체결",
+          "title": "(코스닥)에스티팜 - [기재정정]단일판매ㆍ공급계약체결",
           "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800255"
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900327"
         }
       ],
       "watch": [
@@ -881,7 +881,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-29T04:12:18.264536Z"
+      "updatedAt": "2026-12-29T04:58:44.701362Z"
     },
     {
       "asOf": "2026-12-28",
