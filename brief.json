@@ -3,7 +3,7 @@
     {
       "asOf": "2026-12-30",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 금감원 DART, 미국 SEC. 코스피 5,139.09 (2026-12-28); S&P 500 7,418.97 (2026-12-28); 원·달러 1,333.25 (2026-12-28); VIX 15.43 (2026-12-28). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,139.09 (2026-12-28); S&P 500 7,418.97 (2026-12-28); 원·달러 1,333.25 (2026-12-28); VIX 15.43 (2026-12-28). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
@@ -769,6 +769,14 @@
       "news": [
         {
           "region": "한국",
+          "date": "2026-12-30",
+          "source": "전남일보|진일보",
+          "title": "코스피, 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급 주목",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xSl93Zk1EckVyVHE1bmloQ2hSS0RoWXhBN1dzbkl4Zk1kNU4zUmVkY0NRZlBrMDNNbnRPQVpLWko1ZnE2d0hva01nSDN5NW82UFppNmxDVFpoWHBILWVaZ3RtMS1tMjlKbTRWMmltYw?oc=5"
+        },
+        {
+          "region": "한국",
           "date": "2026-12-29",
           "source": "연합뉴스TV",
           "title": "’쿠바 공습’에도 코스피 훈풍…코스닥도 상승 마감",
@@ -790,14 +798,6 @@
           "title": "코스피, 미 쿠바 공습에도 상승 마감...5,200선 회복",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aT0NCNFQ5RnNkT0xjLUtVZW1uUkJkUm1ZOEEwSlhXWjFwRTJBMWVidFJGWHIwMXdITVpmYTJWWldPdEYzNTJIR2RSLXlCOThqYXdiY1VuRzNSbEdSZWJMX1oyUlpUTTI2S0ZxQ3NhS3I3dllCY0E?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-29",
-          "source": "한양경제",
-          "title": "[마감시황] 코스피, 개인 매수세에 1.93% 상승...5200선 회복",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02UV9uRGZKckQ1Z3c1TTBPM1hlbUJrN2l0VHlMSmdLZkF1bksxMlNqZ2hxYXNNUXhYbEZVS3RXS2hyYW5wQ2QtQ2d5WEFJaHB0Ui16dlNrMEpuOG51MjE0QkdPUWVGaTVOSW8zNU1MQWhZQQ?oc=5"
         },
         {
           "region": "미국",
@@ -865,7 +865,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-29T17:29:49.324148Z"
+      "updatedAt": "2026-12-29T18:18:41.144943Z"
     },
     {
       "asOf": "2026-12-29",
