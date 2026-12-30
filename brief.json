@@ -3,18 +3,14 @@
     {
       "asOf": "2026-12-30",
       "title": "한·미 주요 시장 지표 자동 집계",
-      "summary": "지표 갱신 지연: 코스피. 기존 관측값 유지. 뉴스·공시 10건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,139.09 (2026-12-28); S&P 500 7,418.97 (2026-12-28); 원·달러 1,333.25 (2026-12-28); VIX 15.43 (2026-12-28). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
+      "summary": "뉴스·공시 12건 수집. 일부 출처 접속 실패: 금융위원회, 미국 SEC. 코스피 5,238.44 (2026-12-29); S&P 500 7,393.40 (2026-12-29); 원·달러 1,337.14 (2026-12-29); VIX 15.55 (2026-12-29). 환율 기준은 출처별로 다릅니다. 시장 영향은 제목 기반 참고 설명입니다.",
       "metrics": [
         {
           "key": "kospi",
-          "date": "2026-12-28",
-          "value": 5139.0898,
-          "previous": 5246.4302,
+          "date": "2026-12-29",
+          "value": 5238.4399,
+          "previous": 5139.0898,
           "points": [
-            {
-              "date": "2026-10-26",
-              "value": 5469.4702
-            },
             {
               "date": "2026-10-27",
               "value": 5638.3398
@@ -190,6 +186,10 @@
             {
               "date": "2026-12-28",
               "value": 5139.0898
+            },
+            {
+              "date": "2026-12-29",
+              "value": 5238.4399
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -197,14 +197,10 @@
         },
         {
           "key": "sp500",
-          "date": "2026-12-28",
-          "value": 7418.9702,
-          "previous": 7430.9302,
+          "date": "2026-12-29",
+          "value": 7393.3999,
+          "previous": 7418.9702,
           "points": [
-            {
-              "date": "2026-10-23",
-              "value": 7623.6802
-            },
             {
               "date": "2026-10-26",
               "value": 7676.77
@@ -380,6 +376,10 @@
             {
               "date": "2026-12-28",
               "value": 7418.9702
+            },
+            {
+              "date": "2026-12-29",
+              "value": 7393.3999
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -387,14 +387,10 @@
         },
         {
           "key": "usdkrw",
-          "date": "2026-12-28",
-          "value": 1333.25,
-          "previous": 1336.25,
+          "date": "2026-12-29",
+          "value": 1337.14,
+          "previous": 1333.25,
           "points": [
-            {
-              "date": "2026-10-26",
-              "value": 1321.76
-            },
             {
               "date": "2026-10-27",
               "value": 1324.77
@@ -570,6 +566,10 @@
             {
               "date": "2026-12-28",
               "value": 1333.25
+            },
+            {
+              "date": "2026-12-29",
+              "value": 1337.14
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -577,14 +577,10 @@
         },
         {
           "key": "vix",
-          "date": "2026-12-28",
-          "value": 15.43,
-          "previous": 14.82,
+          "date": "2026-12-29",
+          "value": 15.55,
+          "previous": 15.43,
           "points": [
-            {
-              "date": "2026-10-26",
-              "value": 18.39
-            },
             {
               "date": "2026-10-27",
               "value": 17.52
@@ -760,6 +756,10 @@
             {
               "date": "2026-12-28",
               "value": 15.43
+            },
+            {
+              "date": "2026-12-29",
+              "value": 15.55
             }
           ],
           "source": "Yahoo Finance (일봉 종가)",
@@ -770,66 +770,66 @@
         {
           "region": "한국",
           "date": "2026-12-30",
-          "source": "전남일보|진일보",
-          "title": "코스피, 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급 주목",
-          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xSl93Zk1EckVyVHE1bmloQ2hSS0RoWXhBN1dzbkl4Zk1kNU4zUmVkY0NRZlBrMDNNbnRPQVpLWko1ZnE2d0hva01nSDN5NW82UFppNmxDVFpoWHBILWVaZ3RtMS1tMjlKbTRWMmltYw?oc=5"
-        },
-        {
-          "region": "한국",
-          "date": "2026-12-29",
           "source": "연합뉴스TV",
-          "title": "’쿠바 공습’에도 코스피 훈풍…코스닥도 상승 마감",
+          "title": "코스피 5,200선 회복 마감…코스닥 3%대 급등",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBY2x5Ymd0Vm5DQjVwNzRlVzlPaFlPQWVSaFdmNGRtVnVqTXVJT2xjc3VvUkVhcUNRMjE1T1VpZm9wVi1wdC1lYkRpeXhHdEh5TFJYNXYzTXhhNWgweTMxeWwxNzNxWG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0YWRjQzAySTNZeU55Wm5iNWtSVU5YM0pRcDA2TVk0VFpZN0lQZVVrazBTMGhxVno1OWtqZUtxZmcyQ3RfUkJLT0lhV1NkSDBqcVhXNFY3VTFLNFYxTFpTUGlGMVlJX28?oc=5"
         },
         {
           "region": "한국",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "연합뉴스",
-          "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
-          "impact": "자동 분류: 주주환원 관련 공시는 주당 가치와 수급에 영향을 줄 수 있습니다. 규모·조건을 원문에서 확인하세요.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uZk9hMWdReEtDTzJQaEJISk9uN1RuUl82M3FhMFpnaUs5RW5XY2FwNTh2THpGUFphSXJKSGF6ZXo5a29DdzExdUxFSW1ycUNPZ3d0VkVnOUtsam_SAWBBVV95cUxOSDNVbE9HNnZkZExyeW9XX0p1RXV1VVFzaGotSUNWR0hkNE01VjlOdFY5aXZWdVo3RGlIV1ZadEk0ZjFsVGxReVp5bWhDanowTnF0TTRHSGNSQ3oxNTF1NFU?oc=5"
+          "title": "코스피, 장중 1%대 약세 지속 5,100대…코스닥 1% 안팎 강세",
+          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10dUI3ZHk4bnp3U2pmWkdnLVo2MkNKVG10c0ZxYzNrN2p0NTVHa2Ytc1Yza3RCa1AzOFVNOHhlcUp1T1ZGTlIxaXRSR2U1bFd2emZVOXJMdHJBMXfSAWBBVV95cUxPTjltS2NGam5jeGtpeWRPcXJHOC04V0Z4emd6emlENDRPVnMwTjEwdVZjMXVKYXBSNEhxVVdYcWIxWXpfZktqeDdrRnp6clJkQllOdGQxYzlSelZHZl9nTWo?oc=5"
         },
         {
           "region": "한국",
-          "date": "2026-12-29",
-          "source": "YTN",
-          "title": "코스피, 미 쿠바 공습에도 상승 마감...5,200선 회복",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aT0NCNFQ5RnNkT0xjLUtVZW1uUkJkUm1ZOEEwSlhXWjFwRTJBMWVidFJGWHIwMXdITVpmYTJWWldPdEYzNTJIR2RSLXlCOThqYXdiY1VuRzNSbEdSZWJMX1oyUlpUTTI2S0ZxQ3NhS3I3dllCY0E?oc=5"
+          "date": "2026-12-30",
+          "source": "MBC 뉴스",
+          "title": "올해 마지막 거래일, AI 반도체 규제 우려 속 코스피 하락 개장",
+          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5WkFHYVJ3cXVaRkRXMnY0ai1hWUhCTUFkMmxXaTZnWl80R2xrTlhaY2Y1SFptajdpMExIRWFOWlM5NVhxaXR0bVpoQTViTWlhZFZydVpuNUJrNVhmcjBObFhfYVpDV3pLZEZ2ZGFXX3d0bFY0d1HSAXZBVV95cUxNVUdJazdUeWVVenJJVnhiNG14U1dIZEhSbnhhaWNtdmJDakRnWjJHdl82MnFRdGFMZVpSSmxyZHZVVk83S0t6bU1OUFJRSk1iUVhpeTl5TEpNRFBjUFA0MWRpYW9HNWFpczZaaWhFQ2VBY21rRjJB?oc=5"
+        },
+        {
+          "region": "한국",
+          "date": "2026-12-30",
+          "source": "이코노미톡뉴스",
+          "title": "[코스피] 외국인만 48조원 잔치판 … \"손실 만회 지수 7,764 언제 가능할까\"",
+          "impact": "자동 분류: 투자자별 수급은 단기 주가 변동의 참고 지표입니다. 거래대금과 업종별 흐름을 함께 확인하세요.",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nZzY2NGVxQTUtYzl0Qlh5cm11clVDSkhlb19EWUZjU0FNN09CNk1PTmFyUzdYY1pZRlRXNzY5bkRnNi1FLUptUVRQa0JVSnlpclZlUzRNelNrYlQwYUVXcWw2NjQ2WXlTYzF3bHp3?oc=5"
         },
         {
           "region": "미국",
           "date": "2026-12-30",
-          "source": "CBC뉴스",
-          "title": "[속보] 뉴욕증시 주요종목은?…엔비디아·마이크론·AMD 약세",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwbVZDRVlUZTV3UUZvZ0VMaVpRa29zcFV3TjdXUWtNX2FITWZnZVJVc2NrTVNaWjFFYnU0bXhqMk9FQy02bEZKMnpiUG5fcUJGdVFBRVFzVHZxRVJ2Zm52WGZ6cGhLUjhR?oc=5"
+          "source": "연합인포맥스",
+          "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5"
         },
         {
           "region": "미국",
-          "date": "2026-12-29",
-          "source": "KBS 뉴스",
-          "title": "뉴욕증시, 미국 쿠바 공습 여파에 하락 마감",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFQVJpX0pfU3FjT1I1eTMxd0JuX2tXcmw5TGpCN04wQzJfVGY3UWxnUW9CbFB2b1NDMkhweHR4RU43NU1aQy1scUNaZ25XQmhrdVB6RkdvaTZlQ0E?oc=5"
-        },
-        {
-          "region": "미국",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "연합뉴스",
-          "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-          "impact": "자동 분류: 반도체·AI 관련 소식은 해당 업종과 지수 비중이 큰 종목의 투자심리에 영향을 줄 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5"
+          "title": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX1liQmh3dGplSWhXdFByMUFic1lrcXlMVjEzZnBqNmU4aVIyVTdzOVdGVWRSUG5wMmpyRVgxdllOWFE1eVI5bnZBVThWaUpHUzJnRFhyRmFrelHSAWBBVV95cUxQTVZIb3k3VlUySVQ2LUlFa0d0TzRCQndJdFlleGNiQnB2MFdTc2JQM1Z0bjZwQzh4N0kwbUY5alFSNmE0ekh2a2pJMjBxQ1dKdi1KQmxJQ0hDTTZqZ3ZOYlQ?oc=5"
         },
         {
           "region": "미국",
-          "date": "2026-12-29",
-          "source": "SBS Biz",
-          "title": "현지시간 28일 뉴욕증시 3대지수 일제히 하락 마감 [투자 노하우]",
+          "date": "2026-12-30",
+          "source": "아주경제",
+          "title": "[뉴욕증시 마감] 美 국채금리 상승·기술주 약세에 하락…나스닥 0.61%↓",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWVRYVJUTmJuMmtpVU43Y0V3LS1qZUNDaEhuT2VDV2xWelhEZEp4Ykd2Q3JWazh5R21yWWxUZUtKOThkdnZQTzUzTUdaRkpseVFhTTh0WVhlUQ?oc=5"
+        },
+        {
+          "region": "미국",
+          "date": "2026-12-30",
+          "source": "경북매일",
+          "title": "뉴욕증시 이틀째 하락…미 국채 5%대에 기술주 약세",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fTDN6bnpXa01kbFFTYzA1N3U2Tm1RQnljMEtDSG8td1hPbGkwZU9sTmhLa0RyT2JYMmVBR2Z3M1cyYzJWb2MwNGU5dG4xSm9OeXpjYmV3RUbSAVhBVV95cUxOX0wzem56V2tNZGxRU2MwNTd1Nk5tUUJ5YzBLQ0hvLXdYT2xpMGVPbE5oS2tEck9iWDJlQUdmdzNXMmMyVm9jMDRlOXRuMUpvTnl6Y2Jld0VG?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IV2I5a3BCY2dySjlkUW10S3pmaGdmWUlSOWNQMG5YVnI0aVpMejN3SEZZM0pDZGZacVVpOWtQY0dsMFVCVHNYd0Vhb280NXFzSXBxUHNtZklmZw?oc=5"
         },
         {
           "region": "정책",
@@ -846,6 +846,22 @@
           "title": "2026년 12월 기업경기조사 결과 및 경제심리지수(ESI)",
           "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
           "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068254&menuNo=200690"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-30",
+          "source": "금감원 DART",
+          "title": "(유가)우진아이엔에스 - [기재정정]단일판매ㆍ공급계약체결",
+          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800246"
+        },
+        {
+          "region": "공시",
+          "date": "2026-12-30",
+          "source": "금감원 DART",
+          "title": "(기타)신한투자증권 - 일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000333"
         }
       ],
       "watch": [
@@ -865,7 +881,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-29T18:18:41.144943Z"
+      "updatedAt": "2026-12-30T02:39:26.534869Z"
     },
     {
       "asOf": "2026-12-29",
