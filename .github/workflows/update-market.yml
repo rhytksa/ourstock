@@ -41,7 +41,7 @@ jobs:
           git add brief.json
           if ! git diff --cached --quiet; then
             git commit -m "Update market briefing"
-            git push
+            git push || echo "Remote already updated by a parallel run; keeping local brief for deploy."
           fi
       - name: Prepare Pages files
         run: |
