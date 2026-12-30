@@ -818,18 +818,18 @@
         {
           "region": "미국",
           "date": "2026-12-30",
-          "source": "아주경제",
-          "title": "[뉴욕증시 마감] 美 국채금리 상승·기술주 약세에 하락…나스닥 0.61%↓",
+          "source": "아시아경제",
+          "title": "[뉴욕증시] 3대 지수 하락 마감…국채금리 상승·구글 해킹에 기술주 약세",
           "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWVRYVJUTmJuMmtpVU43Y0V3LS1qZUNDaEhuT2VDV2xWelhEZEp4Ykd2Q3JWazh5R21yWWxUZUtKOThkdnZQTzUzTUdaRkpseVFhTTh0WVhlUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91d1NUbDlBZU55WnJsd1ZWWm44bDBUX19vSmZDWmgzQUtraW1xVFlWUThnWi0tc2pzdTdFWnZ3TGdROXROYTlSZzRNX2kxbEtHdXp3a19UNjFiUVZ0MnBkcw?oc=5"
         },
         {
           "region": "미국",
           "date": "2026-12-30",
-          "source": "경북매일",
-          "title": "뉴욕증시 이틀째 하락…미 국채 5%대에 기술주 약세",
-          "impact": "자동 수집: 관련 시장 동향을 확인하세요. 기사 제목만으로 주가 변동의 원인을 단정할 수 없습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IV2I5a3BCY2dySjlkUW10S3pmaGdmWUlSOWNQMG5YVnI0aVpMejN3SEZZM0pDZGZacVVpOWtQY0dsMFVCVHNYd0Vhb280NXFzSXBxUHNtZklmZw?oc=5"
+          "source": "아주경제",
+          "title": "[뉴욕증시 마감] 美 국채금리 상승·기술주 약세에 하락…나스닥 0.61%↓",
+          "impact": "자동 분류: 금리·유동성 변화는 할인율과 주식 밸류에이션에 영향을 줄 수 있습니다. 실제 정책과 시장 반응을 확인할 필요가 있습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWVRYVJUTmJuMmtpVU43Y0V3LS1qZUNDaEhuT2VDV2xWelhEZEp4Ykd2Q3JWazh5R21yWWxUZUtKOThkdnZQTzUzTUdaRkpseVFhTTh0WVhlUQ?oc=5"
         },
         {
           "region": "정책",
@@ -851,17 +851,17 @@
           "region": "공시",
           "date": "2026-12-30",
           "source": "금감원 DART",
-          "title": "(유가)우진아이엔에스 - [기재정정]단일판매ㆍ공급계약체결",
-          "impact": "자동 분류: 계약·거래 규모와 이행 조건은 향후 실적에 영향을 줄 수 있습니다. 구체적 조건을 확인하세요.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800246"
+          "title": "(유가)교보증권 - 투자설명서(일괄신고)",
+          "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000368"
         },
         {
           "region": "공시",
           "date": "2026-12-30",
           "source": "금감원 DART",
-          "title": "(기타)신한투자증권 - 일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+          "title": "(기타)두나무 - [기재정정]주요사항보고서(감자결정)",
           "impact": "자동 분류: 기업 공시입니다. 공시 원문을 확인해야 시장 영향의 방향과 규모를 판단할 수 있습니다.",
-          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000333"
+          "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000362"
         }
       ],
       "watch": [
@@ -881,7 +881,7 @@
           "url": "https://data.krx.co.kr/"
         }
       ],
-      "updatedAt": "2026-12-30T02:39:26.534869Z"
+      "updatedAt": "2026-12-30T03:44:43.369930Z"
     },
     {
       "asOf": "2026-12-29",
